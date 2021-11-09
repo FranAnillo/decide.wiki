@@ -8,6 +8,7 @@ Este es un documento para llevar los registros y acciones realizadas por el equi
 # Miembros del grupo (en orden alfabético según apellido):
 
    * [Caparrós López, Paula](https://github.com/PaulaCaparros)
+   * [Pozas Delgado-Brackenbury, Luis](https://github.com/luipozdel)
    
 
 # Resumen de total de reuniones empleadas en el equipo
