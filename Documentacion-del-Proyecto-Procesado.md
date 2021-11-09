@@ -34,3 +34,13 @@ Soportar diferentes tipos de votación: lograr que el módulo de postprocesado s
 * **Aplicar el algoritmo de Webster**: se trata de una versión similar al algoritmo de dhont, la diferencia es que los divisores utilizados en este caso son impares. Este método está diseñado para disminuir la función de prioridad de los partidos con más votos a medida que consiguen escaños, de una manera más drástica que en el caso de los divisores naturales. El método tiende a favorecer a los partidos con menor número de votantes.
 * **Aplicar el algoritmo de votación por sustracción**: se trata de un tipo de votación en el que cada persona sigue teniendo un único voto, pero puede decidir si lo usa de forma aditiva, sumando el voto a otro partido, o de forma sustractiva, restandole un punto a otro partido. Este sistema de voto se ha planteado como una opción con mayor capacidad de definir los sentimientos de los votantes, lo que podría incrementar también la participación en las elecciones.
 * **Aplicar el algoritmo de votación por la regla de hamilton**: se trata de un tipo de votación que se emplea para repartir los escaños. Con este método se comienza asignando a cada opción su cuota inferior. El resto de los escaños se van asignando uno a uno a las opciones cuya cuota tiene mayor resto decimal.
+
+# **Descripción del sistema**
+
+# **Visión global del proceso de desarrollo**
+
+# **Entorno de desarrollo**
+
+# **Ejercicio de propuesta de cambio**
+
+# **Conclusiones y trabajo futuro**
