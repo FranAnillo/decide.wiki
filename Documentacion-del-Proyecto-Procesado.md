@@ -1,5 +1,6 @@
 # **Indicadores del proyecto**
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues| Incremento |
+------------- | ------------- |
 [Salas Castizo, Rafael] | HH | XX | YY | ZZ | II | Descripcion breve |
 [Rodriguez Camino, Diego Miguel] | HH | XX | YY | ZZ | II | Descripcion breve |
 [Luis] | HH | XX | YY | ZZ | II | Descripcion breve |
