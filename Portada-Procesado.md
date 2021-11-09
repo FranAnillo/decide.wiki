@@ -11,13 +11,13 @@ Miembro del equipo  | Implicación |
 [Salas Castizo, Rafael] | [0-10] |
 [Salas Castizo, Rafael] | [0-10] |
 [Salas Castizo, Rafael] | [0-10] |
-[Salas Castizo, Rafael] | [0-10] |
+[Pozas Delgado-Brackenbury, Luis] | [0-10] |
 [Salas Castizo, Rafael] | [0-10] |
 
 [Salas Castizo, Rafael]:https://github.com/rafsalcas1
 [Salas Castizo, Rafael]:https://github.com/rafsalcas1
 [Salas Castizo, Rafael]:https://github.com/rafsalcas1
-[Salas Castizo, Rafael]:https://github.com/rafsalcas1
+[Pozas Delgado-Brackenbury, Luis]:https://github.com/luipozdel
 [Salas Castizo, Rafael]:https://github.com/rafsalcas1
 
 ## Enlaces de interés
