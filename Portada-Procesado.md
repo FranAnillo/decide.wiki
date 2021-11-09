@@ -10,7 +10,7 @@ Miembro del equipo  | Implicación |
 ------------- | ------------- |
 [Caparrós López, Paula] | [0-10] |
 [Salas Castizo, Rafael] | [0-10] |
-[Salas Castizo, Paula] | [0-10] |
+[Salas Castizo, Rafael] | [0-10] |
 [Pozas Delgado-Brackenbury, Luis] | [0-10] |
 [Salas Castizo, Rafael] | [0-10] |
 
