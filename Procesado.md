@@ -9,11 +9,6 @@
 Miembro del equipo  | Implicación |
 ------------- | ------------- |
 [Arellano Martínez, Daniel] | 67 |
-[Botía Domingo, Eduardo Miguel] | 73 |
-[Noguerol Tirado, Juan] | 71 |
-[Sánchez Ruiz, José Manuel] | 67 |
-[Sánchez Saavedra, Alejandro] | 65 |
-[Vázquez Zambrano, Javier] | 68 |
 **TOTAL** | 411  |
 
 ## Enlaces de interés
