@@ -7,7 +7,7 @@
 ## **Miembros del grupo:**
 
 Miembro del equipo  | Implicación |
-------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- |
+------------- | ------------- |
 [Arellano Martínez, Daniel] | 67 |
 [Botía Domingo, Eduardo Miguel] | 73 |
 [Noguerol Tirado, Juan] | 71 |
