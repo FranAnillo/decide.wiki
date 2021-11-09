@@ -8,7 +8,7 @@
 
 Miembro del equipo  | Implicación |
 ------------- | ------------- |
-[Arellano Martínez, Daniel] | 67 |
+[Salas Castizo, Rafael] | 67 |
 **TOTAL** | 411  |
 
 ## Enlaces de interés
