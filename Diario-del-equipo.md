@@ -1,9 +1,9 @@
-Esta es una plantilla propuesta para llevar el diario del equipo. Esta plantilla se puede modificar o adaptar según las necesidades pero el diario del equipo debe seguir las recomendaciones que se exponen en este documento y en el enunciado del "Proyecto de curso" que se encuentra disponible en la wiki de la asignatura.
+Este es un documento para llevar los registros y acciones realizadas por el equipo.
 
 # Decide-Part-Maroma
-    Grupo 2
-    Curso escolar: 2021/2022
-    Asignatura: Evolución y gestión de la configuración
+   *  Grupo 2
+   *  Curso escolar: 2021/2022
+   *  Asignatura: Evolución y gestión de la configuración
 
 # Miembros del grupo (en orden alfabético según apellido):
 
