@@ -16,6 +16,10 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 * Issues: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo
 Incremento: principal incremento funcional del que se ha hecho cargo el miembro del proyecto
 
+# **Integracion con otros grupos**
+Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración:
+* decide-part-Maroma1: se encargará de integrar la visualización.
+
 
 # **Resumen Ejecutivo**
 El proyecto realizado consiste en realizar un incremento en el proyecto Decide, nuestro equipo se ha encargado concretamente en realizar un incremento en el subsistema de post procesado, añadir que en nuestro caso hemos trabajado en conjunto a otro equipo, quienes se han encargado de realizar un incremento del sistema de visualización. El proyecto base de decide ofrecido por la asignatura (EGC) consiste en una serie de subsistemas que, trabajando en equipo, ofrecen una plataforma de votos, por la cual un conjunto de usuarios registrados es capaz de participar en distintas votaciones, siempre que se encuentren registrados en el censo adecuado. Todo esto es capaz de gestionarlo el usuario registrado como administrador.
