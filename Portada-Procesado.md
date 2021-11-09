@@ -8,7 +8,7 @@
 
 Miembro del equipo  | Implicación |
 ------------- | ------------- |
-[Salas Castizo, Rafael] | 67 
+[Salas Castizo, Rafael] | [0-10] |
 **TOTAL** | 411  |
 
 [Salas Castizo, Rafael]:https://github.com/rafsalcas1
