@@ -1,10 +1,10 @@
-# Decide-Part-Maroma
+## Decide-Part-Maroma
 
 * Grupo 2
 * Curso escolar: 2021/2022
 * Asignatura: Evolución y gestión de la configuración
 
-## **Miembros del grupo:**
+## Miembros del grupo:
 
 Miembro del equipo  | Implicación |
 ------------- | ------------- |
