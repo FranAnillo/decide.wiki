@@ -21,7 +21,7 @@ Este es un documento para llevar los registros y acciones realizadas por el equi
 ## ACTA 2021-01
 * Asistentes: A, B, C
 * Acuerdos tomados:
-* * Acuerdo 2021-01-01: redacción del acuerdo
+  * Acuerdo 2021-01-01: redacción del acuerdo
 ..
-* * Acuerdo 2021-01-NN: redacción del acuerdo
+  * Acuerdo 2021-01-NN: redacción del acuerdo
 
