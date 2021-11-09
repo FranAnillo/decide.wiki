@@ -8,13 +8,13 @@
 
 Miembro del equipo  | Implicación |
 ------------- | ------------- |
+[Caparrós López, Paula] | [0-10] |
 [Salas Castizo, Rafael] | [0-10] |
-[Salas Castizo, Rafael] | [0-10] |
-[Salas Castizo, Rafael] | [0-10] |
+[Salas Castizo, Paula] | [0-10] |
 [Pozas Delgado-Brackenbury, Luis] | [0-10] |
 [Salas Castizo, Rafael] | [0-10] |
 
-[Salas Castizo, Rafael]:https://github.com/rafsalcas1
+[Caparrós López, Paula]:https://github.com/PaulaCaparros
 [Salas Castizo, Rafael]:https://github.com/rafsalcas1
 [Salas Castizo, Rafael]:https://github.com/rafsalcas1
 [Pozas Delgado-Brackenbury, Luis]:https://github.com/luipozdel
