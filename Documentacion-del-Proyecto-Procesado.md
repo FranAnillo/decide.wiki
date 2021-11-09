@@ -1,4 +1,4 @@
-#**Resumen Ejecutivo**
+# **Resumen Ejecutivo**
 El proyecto realizado consiste en realizar un incremento en el proyecto Decide, en concreto nuestro equipo se ha encargado de realizar un incremento en el módulo de post procesado, añadir que en nuestro caso hemos trabajado en conjunto a otros dos equipos, quienes se han encargado de realizar un incremento en los módulos de autenticación y votación. El proyecto base de decide ofrecido por la asignatura (EGC) consiste en una serie de módulos que, trabajando en equipo, ofrecen una plataforma de votos, por la cual un conjunto de usuarios registrados es capaz de participar en distintas votaciones, siempre que se encuentren registrados en el censo adecuado. Todo esto es capaz de gestionarlo el usuario registrado como administrador.
 
 De forma resumida podemos establecer que nuestro incremento consiste en:
