@@ -11,7 +11,7 @@ Este es un documento para llevar los registros y acciones realizadas por el equi
    * [Anillo Carrasco, Francisco José](https://github.com/FranAnillo)
    * [Cruz Martínez, Carlos](https://github.com/CarlosXCruz)
    * [Dorante Sánchez, Daniel](https://github.com/DanielDS03)
-   * [Vicente Vázquez, Eugenio](https://github.com/eugvisvaz)
+   * [Vicente Vázquez, Eugenio](https://github.com/eugvicvaz)
    * [Viera Vázquez, Jesús](https://github.com/jesvievaz)
    
 
