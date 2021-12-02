@@ -1,6 +1,6 @@
 # **Indicadores del proyecto**
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues| Incremento |
-------------- | ------------- |
+------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 [Alcón Granado, Álvaro] | HH | XX | YY | ZZ | II | Descripción breve |
 [Anillo Carrasco, Francisco José] | HH | XX | YY | ZZ | II | Descripción breve |
 [Cruz Martínez, Carlos] | HH | XX | YY | ZZ | II | Descripción breve |
