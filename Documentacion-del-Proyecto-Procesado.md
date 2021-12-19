@@ -18,7 +18,7 @@ Incremento: principal incremento funcional del que se ha hecho cargo el miembro 
 
 # **Integracion con otros grupos**
 Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración:
-* decide-part-Maroma1: se encargará de integrar la visualización.
+* decide-part-Maroma1: se encargará de integrar la visualización y votacion
 
 
 # **Resumen Ejecutivo**
