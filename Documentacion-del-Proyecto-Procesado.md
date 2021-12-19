@@ -1,11 +1,10 @@
 # **Indicadores del proyecto**
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues| Incremento |
 ------------- | ------------- |------------- | ------------- |------------- | ------------- |------------- |
-Salas Castizo, Rafael | HH | XX | YY | ZZ | II | Descripcion breve |
-Rodriguez Camino, Diego Miguel | HH | XX | YY | ZZ | II | Descripcion breve |
+Caparrós López, Paula | HH | XX | YY | ZZ | II | Descripcion breve |
 Pozas Delgado-Brackenbury, Luis | HH | XX | YY | ZZ | II | Descripcion breve |
-Gonzalo | HH | XX | YY | ZZ | II | Descripcion breve |
-Paula | HH | XX | YY | ZZ | II | Descripcion breve |
+Rodriguez Camino, Diego Miguel | HH | XX | YY | ZZ | II | Descripcion breve |
+Salas Castizo, Rafael | HH | XX | YY | ZZ | II | Descripcion breve |
 Total | HH | XX | YY | ZZ | II | Descripcion breve |
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
