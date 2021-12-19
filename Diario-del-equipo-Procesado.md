@@ -9,7 +9,9 @@ Este es un documento para llevar los registros y acciones realizadas por el equi
 
    * [Caparrós López, Paula](https://github.com/PaulaCaparros)
    * [Pozas Delgado-Brackenbury, Luis](https://github.com/luipozdel)
-   
+   * [Rodríguez Camino, Diego Miguel](https://github.com/dierodcam)
+   * [Salas Castizo, Rafael](https://github.com/rafsalcas1)
+
 
 # Resumen de total de reuniones empleadas en el equipo
 * Total de reuniones: TR
