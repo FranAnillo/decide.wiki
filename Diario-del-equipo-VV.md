@@ -23,9 +23,52 @@ Este es un documento para llevar los registros y acciones realizadas por el equi
 * Total de tiempo empleado en reuniones virtuales: TTRP
 
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
-## ACTA 2021-01
-* Asistentes: A, B, C
+
+#### Acta 2021-01 ####
+* Asistentes:
+  * Alcón Granado, Álvaro
+  * Anillo Carrasco, Francisco José
+  * Cruz Martínez, Carlos
+  * Dorante Sánchez, Daniel
+  * Vicente Vázquez, Eugenio
+  * Viera Vázquez, Jesús
+* Acuerdos tomados: (Acuerdos Acta Fundacional)
+  * Acuerdo 2021-01-01: Constitución de la Sociedad **Decide-Part-Maroma**
+  * Acuerdo 2021-01-02: Aprobación de los Estatutos de la Sociedad
+  * Acuerdo 2021-01-03: Designación de la Junta Directiva de la entidad
+  * Acuerdo 2021-01-04: Consentimiento a la Administración encargada de la comprobación de los datos de identidad de los firmantes
+
+#### Acta 2021-02 ####
+* Asistentes:
+  * Alcón Granado, Álvaro
+  * Anillo Carrasco, Francisco José
+  * Cruz Martínez, Carlos
+  * Dorante Sánchez, Daniel
+  * Vicente Vázquez, Eugenio
+  * Viera Vázquez, Jesús
 * Acuerdos tomados:
-  * Acuerdo 2021-01-01: redacción del acuerdo
-..
-  * Acuerdo 2021-01-NN: redacción del acuerdo
+  * Acuerdo 2021-02-01: Identificación de las tareas relativas a la documentación del proyecto correspondiente al M1
+  * Acuerdo 2021-02-02: Asignación de las tareas relativas a la documentación del proyecto correspondiente al M1
+
+#### Acta 2021-03 ####
+* Asistentes:
+  * Alcón Granado, Álvaro
+  * Anillo Carrasco, Francisco José
+  * Cruz Martínez, Carlos
+  * Dorante Sánchez, Daniel
+  * Vicente Vázquez, Eugenio
+  * Viera Vázquez, Jesús
+* Acuerdos tomados:
+  * Acuerdo 2021-03-01: Decisión sobre las incrementaciones a implementar
+
+#### Acta 2021-04 ####
+* Asistentes:
+  * Alcón Granado, Álvaro
+  * Anillo Carrasco, Francisco José
+  * Cruz Martínez, Carlos
+  * Dorante Sánchez, Daniel
+  * Vicente Vázquez, Eugenio
+  * Viera Vázquez, Jesús
+* Acuerdos tomados:
+  * Acuerdo 2021-04-01: Identificación de las tareas relativas a la implementación del proyecto correspondiente al M2
+  * Acuerdo 2021-04-02: Asignación de las tareas relativas a la implementación del proyecto correspondiente al M2
