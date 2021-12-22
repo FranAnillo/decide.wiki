@@ -49,6 +49,7 @@ Este es un documento para llevar los registros y acciones realizadas por el equi
 * Acuerdos tomados:
   * Acuerdo 2021-02-01: Identificación de las tareas relativas a la documentación del proyecto correspondiente al M1
   * Acuerdo 2021-02-02: Asignación de las tareas relativas a la documentación del proyecto correspondiente al M1
+  * Acuerdo 2021-02-03: Establecimiento de la plantilla para la realización de los commits del proyecto (Anexo I)
 
 #### Acta 2021-03 ####
 * Asistentes:
@@ -72,3 +73,12 @@ Este es un documento para llevar los registros y acciones realizadas por el equi
 * Acuerdos tomados:
   * Acuerdo 2021-04-01: Identificación de las tareas relativas a la implementación del proyecto correspondiente al M2
   * Acuerdo 2021-04-02: Asignación de las tareas relativas a la implementación del proyecto correspondiente al M2
+
+##Anexo I
+[TipoDeCommit] [FicheroModificado]
+[DescripcionModificacion]
+
+Donde:
+  * [TipoDeCommit] es "Cambio/s", "Adición", "Eliminación" o "Actualización"
+  * [FicheroModificado] es el nombre del fichero cambiado
+  * [DescripcionModificacion] es un breve resumen de lo realizado en el commits
