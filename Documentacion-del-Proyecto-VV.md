@@ -24,11 +24,191 @@ Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar
 
 # **Resumen Ejecutivo**
 
+El presente apartado recoge los aspectos realizados durante el desarrollo del proyecto y los datos relevantes ocurridos en este. Concretamente, el Equipo de Desarrollo ha desarrollado nuevas funcionalidades para las secciones de Votaciones y Visualización.
+
+Durante la primera fase, el Equipo de Desarrollo, en reunión, discutió los posibles incrementos y sus respectivos desarrollos, teniendo en cuenta la naturaleza de los mismos y sus efectos en el sistema completo.
+
+Finalmente, el conjunto de los incrementos acordados fueron:
+ * Implementación de votaciones binarias
+ * Implementación de votaciones preferencia
+ * Incorporación de un código QR para la visualización de los resultados
+ * 
+ * 
+ *
+
+Las votación binaria consiste en una votación simple con únicamente dos respuestas, correspondientes al Sí y el No.
+
+Las votaciones preferencias consisten en una o varias preguntas, que se presentan junto a un conjunto de respuestas, las cuales deben ser ordenadas según la preferencia del encuestado
+
+El código QR...
+
+Cuarto
+
+Quinto
+
+Sexto
+
+En función de lo acordad, el diagrama de entidades termina de la siguiente forma:
+
+[ Diagrama ]
+
+Tras esto, se procedió con el desarrollo del código necesario, estando este dividido para que todos tuviesen una carga de trabajo equitativa. Tras el reparto, el desarrollo transcurrió sin ninguna incidencia relevante. Gracias al buen ambiente de trabajo, los distintos integrantes del equipo no tuvieron problemas en solicitar ayuda o prestarla a quien la necesitase.
+
 # **Descripción del sistema**
+
+El presente apartado tiene como objetivo describir el subsistema desarrollado por nuestro equipo desde un punto de vista funcional y arquitectónico, a partir de los diferentes incrementos acordados.
+
+Para ello, se muestran y desarrollan los diferentes modelos implementados como consecuencia de la planificación ejecutada.
+
+### Votaciones binarias
+
+Las votaciones binarias son un tipo de votaciones que dispone de una pregunta cuyas únicas respuestas tienen valores binarios, "Sí" (True) o "No" (False).
+
+Para implementar este tipo de votaciones se han desarrollado dos modelos, "VotacionBinaria" y "RespuestaBinaria", siendo la implementación de dichos modelos la que se muestra a continuación:
+
+`
+Code
+`
+
+En el caso de la votación binaria, se almacenan los siguientes campos: X, Y, Z.
+
+En el caso de la respuesta binaria, se almacenan los siguientes campos: X, Y, Z.
+
+Además, se ha procedido a la implementación de distintos métodos auxiliares que permiten realizar diferentes operaciones con los modelos, con objeto de facilitar el trabajo del resto de subsistemas.
+
+Esto métodos auxiliares permiten:
+ * Contar el número de respuestas "Sí" de una votación binaria.
+ * Contar el número de respuestas "No" de una votación binaria.
+ * Añadir una nueva respuesta a una votación binaria.
+
+### Votación preferencia
+
+Las votaciones preferencia incluyen una o varias preguntas, teniendo cada uno de estas varias opciones como respuestas, que deben ser ordenadas según la preferencia del encuestado. Las respuestas emitidas representan una preferencia dentro de un aspecto concreto.
+
+Para implementar este tipo de votaciones se han desarrollado cuatro modelos, "VotacionPreferencia", "PreguntaPreferencia", "OpcionRespuesta" y "RespuestaPreferencia", siendo la implementación de dichos modelos la que se muestra a continuación:
+
+`
+Code
+`
+
+En el caso de la votación preferencia, se almacenan los siguientes campos: X, Y, Z.
+
+En el caso de la pregunta preferencia, se almacenan los siguientes campos: X, Y, Z.
+
+En el caso de la opción respuesta, se almacenan los siguiente campos: X, Y, Z.
+
+En el caso de la respuesta preferencia, se almacenan los siguientes campos: X, Y, Z.
+
+Además, se ha procedido a la implementación de distintos métodos auxiliares que permiten realizar diferentes operaciones con los modelos, con objeto de facilitar el trabajo del resto de subsistemas.
+
+Esto métodos auxiliares permiten:
+ * Contar el número de preguntas preferencia en una votación preferencia.
+ * Añadir una nueva pregunta preferencia en una votación preferencia.
+ * Contar el número de opciones de una pregunta preferencia.
+ * Añadir una nueva opción a una pregunta preferencia.
+ * Añadir una nueva respuesta a una opción.
+ * Calcular la media de preferencia de una opción.
+ * Crear un listado con el número de veces que se ha establecido en cada posición una opción concreta.
+
+### QR
 
 # **Visión global del proceso de desarrollo**
 
 # **Entorno de desarrollo**
+
+En el Equipo de Desarrollo han sido usados dos entornos desarrollo distintos. El primero de ellos corresponde a una instalación de Ubuntu nativa en el ordenador del desarrollador. El segundo trata de la utilización de una maquina virtual de Ubuntu en un sistema Windows.
+
+Como editor de código hemos utilizado Visual Studio Code puesto que otorgaba gran facilidad para la gestión del propio código desarrollado, el manejo de las ramas y la integración con comandos por consola.
+
+Por otro lado, hemos contados con un entorno común, basado en Django, para todo el sistema, estando todo el desarrollo integrado en dicho entorno.
+
+Por último, se requiere un entorno virtual y el lenguaje de programación Python.
+
+Para la creación del entorno virtual usamos el comando: `python3 -m venv NOMBRE_ENTORNO_VIRTUAL`
+
+Posteriormente, estando situado en el entorno virtual creado, procedemos a activarlos mediante: `source NOMBRE_ENTORNO_VIRTUAL/bin/activate`
+
+El siguiente paso es poseer en nuestro equipo local el proyecto que se encuentra en el repositorio remoto, para lo que se siguen los siguientes pasos:
+ * Creamos una carpeta donde guardar el proyecto: `mkidr NOMBRE_CARPETA`
+ * Dentro de dicha carpeta inicializamos el repositorio de git: `git init`
+ * Configuramos el repositorio remoto: `git remote add origin https://github.com/FranAnillo/decide`
+ * Se procede con la obtención de todas las ramas del remoto: `git pull origin`
+ * Finalmente, se elige la rama en la que trabajar: `git checkout NOMBRE_RAMA`
+
+Una vez realizado este apartado, se procede con la instalación de los requisitos necesarios para el funcionamiento de la aplicación, los cuales se encuentran con dentro del fichero "requirements.txt", con la siguiente estructura:
+
+`
+Django==2.0.12
+pycryptodome==3.6.6
+djangorestframework==3.9.1
+django-cors-headers==2.1.0
+request==2.20.0
+django-filter==1.1.0
+psycopg2-binary==2.8.6
+django-rest-swagger==2.2.0
+coverage==4.5.2
+django-nose==1.4.6
+jsonnet==0.12.1
+`
+
+Cada una de las líneas que aparecen corresponde con un módulo que se debe instalar, así como la versión necesario:
+
+ * Django: Un framework web de alto nivel que fomenta el desarrollo rápido y el diseño limpio y pragmático.
+ * PyCryptodome: Un paquete autónomo de Python con estructuras criptográficas de bajo nivel.
+ * Django REST framework: Un conjunto de herramientas para la creación de API web.
+ * django-cors-headers: Una aplicación de Django para el manejo de encabezados en servidores necesarios para el intercambio de recursos entre orígenes (CORS).
+ * django-filter: Una aplicación genérica y reutilizable para aliviar la escritura de algunos bits del código vista.
+ * psycopg2-binary: Un adaptador de base de datos PostgreSQL para lenguaje Python.
+ * django-rest-swagger: Documentación Swagger para Django REST.
+ * coverage: Permite la aplicación de informes de cobertura de prueba en Django.
+ * django-nose: Permite el uso de nose en las pruebas de Django.
+ * jsonnet: Permite utilizar JSON en el proyecto.
+
+Para su ejecución e instalación, se utiliza el comando `pip install -r requirements.txt`
+
+Tras la instalación, debemos proceder con la base de datos local, cuyas credenciales se encontraran en el fichero "local_settings.py" y serán definidas mediante:
+
+`
+sudo su - postgres
+psql -c “create user decide with password ‘decide’”
+psql -c “create database decidedb owner decide”
+psql -c “ALTER ROLE decide CREATEDB”
+psql -c “ALTER USER decide CREATEDB”
+exit
+`
+
+Posteriormente, se debe crear un usuario para la aplicación "decide": `python3 ./manage.py createsuperuser`
+
+Ejecutamos las migraciones necesarias para el funcionamiento de la aplicación:
+ * `python3 ./manage.py makemigrations`
+ * `python3 ./manage.py migrate`
+
+Por último, se procede con la ejecución: `python3 ./manage.py runserver`
+
+Para el despliegue mediante Heroku, tendremos que realizar una serie de pasos adicionales.
+
+En primer lugar, procedemos a la instalación a través de `curl https://cli-assets.heroku.com/install.sh | sh`
+
+Se inicia sesión en la plataforma: `heroku login -i`
+
+Se procede con la creación de una aplicación y añadimos un nuevo remoto: `heroku create "app name" heroku git:remote -a "app name"`
+
+Se realiza un push a la dicha rama: `git push heroku master`
+
+Se definen los parámetros por defectos en "settings.py":
+
+`
+BASEURL = 'https://TU URL'
+APIS = {}
+import django_heroku
+django_heroku.settings(locals())
+`
+
+Para finalizar, se incorporan dos nuevas líneas al fichero "requirements.txt":
+ * django-heroku
+ * gunicorn
+
+Para conectar con Heroku se crea un superusuario: `heroku run -a YOUR APP NAME "sh -c 'cd decide && python manage.py createsuperuser'"`
 
 # **Ejercicio de propuesta de cambio**
 
