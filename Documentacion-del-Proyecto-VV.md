@@ -158,9 +158,8 @@ A nivel interno, se ha elegido un Project Manager encargado del correcto avance 
 
 Además, se han utilizado dos herramientas complementarias para el conjunto de los equipos, las cuales son:
  * **Codacy**, que permite conocer el estado de la calidad del código fuente durante el desarrollo, evitando diferentes errores a causa de los llamados "malos olores". En función de los indicadores que presenta esta plataforma, se puede evitar un aumento considerable de la deuda técnica. Concretamente, este equipo de desarrollo marcó como objetivo la revisión de esta herramienta
- con cada incremento  desarr llado*
-
-**Heroku**,
+ con cada incremento  desarrollado
+ * **Heroku**, que permite el despliegue de la plataforma en internet. Dicha plataforma es común para cada grupo, de forma que se realiza una subida común de los datos que se encuentran en el repositorio. De forma adicional, se han elaborado dos despliegues auxiliares para las ramas de tipo "develop", con objeto de probar las diferentes funcionalidades en el despliegue de forma previa a la integración
 
 # **Entorno de desarrollo**
 
