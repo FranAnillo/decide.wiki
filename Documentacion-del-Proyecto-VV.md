@@ -267,18 +267,124 @@ Se entiende como incidencia cualquier situación inesperada que pueda afectar a 
 
 En el supuesto que algún integrante del equipo de desarrollo encontrara alguna situación reconocida como incidencia, el plan de gestión de incidencias recoge una guía para la creación, gestión y resolución de esta.
 
-1. Se procede a comunicar al Project Manager la apertura de una incidencia por alguno de los canales escritos habilitados para tal efecto. Esta comunicación irá acompañada de una breve explicación de la situación que atenderá a la siguiente plantilla:
+1. Se comunica al Project Manager la apertura de una incidencia por alguno de los canales escritos habilitados para tal efecto. Esta comunicación irá acompañada de una breve explicación de la situación que atenderá a la siguiente plantilla:
 
-|Generador de la incidencia |Miembro del equipo de desarrollo |
-|Motivo de la creación de la incidencia |Descripción breve de la incidencia interna |
-|Sección del código afectada |Ruta y nombre de los ficheros afectados, si los hubiese |
-|Propuesta de solución |Posible solución que propone el integrante del equipo de desarrollo |
-|Miembros propuestos para la resolución |Listado de integrantes que se estima son necesarios para la resolución |
-|Prioridad estimada |Importancia de la resolución [Alta, Media, Baja] |
+| Plantilla | Incidencia Interna |
+| ----- | ----- |
+| Generador de la incidencia | Miembro del equipo de desarrollo |
+| Motivo de la creación de la incidencia | Descripción breve de la incidencia interna |
+| Sección del código afectada | Ruta y nombre de los ficheros afectados, si los hubiese |
+| Propuesta de solución | Posible solución que propone el integrante del equipo de desarrollo |
+| Miembros propuestos para la resolución | Listado de integrantes que se estima son necesarios para la resolución |
+| Prioridad estimada | Importancia de la resolución según el generador de la incidencia [Alta, Media, Baja] |
+
+2. Se procede con la convocatoria de reunión a todos los integrantes del equipo de desarrollo con objeto de explicar, gestionar y, si procede, solucionar la incidencia. La elección de la fecha de celebración de la reunión corresponderá al Project Manager, sin perjuicio, en la medida de los posibles, de las obligaciones habituales de cada integrante de equipo respecto al trabajo asignado.
+
+3. Durante la reunión, se presentará al equipo de desarrollo la incidencia recibida por parte del generador de la incidencia, quien podrá aportar cuantas pruebas gráficas estime, así como cuantas explicaciones considere y/o le sean requeridas.
+
+4. Los integrantes del equipo de desarrollo debatirán y tomarán aquella solución que estimen mejor y más conveniente para el correcto desarrollo del proyecto. Una vez hallado el consenso, el Project Manager deberá rellenar la siguiente plantilla:
+
+| Plantilla | Reunión de Incidencia |
+| ---- | ---- |
+| Fecha de la reunión | Fecha en la que tiene lugar la reunión |
+| Asistentes | Listado de asistentes |
+| Descripción de la incidencia | Descripción detallada de la incidencia tras la valoración de los asistentes |
+| Sección del código afectado | Ruta y nombre de los ficheros afectados, si los hubiese |
+| Tiempo estimado de resolución | Tiempo aproximado que se invertirá en la solución de la incidencia |
+| Propuesta de solución | Posible solución que propone el integrante del equipo de desarrollo |
+| Miembros designados | Listado de integrantes asignados a la solución |
+| Prioridad real | Importancia de la resolución según el equipo de desarrollo [Alta, Media, Baja ] |
+
+5. Tras la reunión, se procederá a la creación de una nueva tarea en el tablero correspondiente con la descripción de los datos obtenidos en la reunión: descripción de la incidencia, sección del código afectado, tiempo estimado de resolución y propuesta de solución. De la misma forma, se encontrará asignada al integrante o los integrantes encargados.
+
+6. Los encargados de resolver la incidencia, en caso de estar relacionado con el código fuente del proyecto, crearán una nueva rama, según la política de creación de estas para realizar las modificaciones oportunas. 
+
+7. Una vez ejecutada la solución y completado el desarrollo, se completará el siguiente informe:
+
+| Plantilla | Resolución Incidencia |
+| ---- | ---- |
+| Fecha de resolución | Fecha en la que es implementada la solución |
+| Tiempo empleado | Tiempo total empleado en la resolución |
+| Solución implementada | Descripción detallad de la solución ejecutada y los efectos resultantes |
+| Sección del código afectada | Ruta y nombre de los ficheros afectados, si los hubiese |
+
+8. Dicho informe será presentado al Project Manager, quien contrastará los resultados con la incidencia presentada y determinará si esta ha sido resuelta.
+
+9. Por último, el Project Manager desplazará la issue del tablero de tareas a la columna "Done" y procederá a su cierre.
+
+# **Gestión de cambios**
 
 # **Gestión del código fuente**
 
+La gestión del código fuente viene determinada por dos vertientes principales: la estrategia de ramas y la política de commits.
+
+### Estrategia de ramas
+
+La estrategia a usar para la creación, uso, nomenclatura y demás aspectos se encontrará basada en GitFlow, de forma que cada grupo contará con una rama de tipo "develop", nombradas como "Equipo-1" y "Equipo-2". A partir de cada uno de estas, se crearán el resto dependiendo de cada funcionalidad que se vaya a desarrollar.
+
+La nomenclatura de todas las ramas a crear mantendrá la siguiente estructura:
+
+[Tipo] / [Código] - [Número]
+
+Donde:
+ * Tipo es el tipo de rama a crear: feature, hotfix
+ * Código es el identificador del grupo: VV o PP
+ * Número es el número de la issue que se implementa
+
+### Política de commits
+
+La estrategia a utilizar para los distintos commits atenderá a "1 issue, 1 branch". De esta forma, se creará una única rama por cada "issue" en el tablero de desarrollo.
+
+La estructura de los commits responderá a la siguiente formula:
+
+[TipoDeCommit] [FicheroModificado] 
+
+[DescripcionModificacion]
+
+Donde:
+
+[TipoDeCommit] es "Cambio/s", "Adición", "Eliminación" o "Actualización"
+[FicheroModificado] es el nombre del fichero cambiado
+[DescripcionModificacion] es un breve resumen de lo realizado en el commits
+
 # **Gestión de la construcción e integración continua**
+
+El presente apartado pretende detallar como se han utilizado distintas herramientas en los procesos de construcción e integración continua.
+
+### GitHub
+
+El repositorio del código fuente es gestionado mediante la plataforma de GitHub, con un único repositorio común generado mediante un fork al repositorio de la asignatura.
+
+Dentro de este cada equipo cuenta con su propia rama de tipo "develop", de la cual se obtienen cuantas ramas se estimen oportunas, atendiendo al plan de gestión del código fuente.
+
+Con cada commits realizado, los distintos integrantes de los equipos avisan a sus respectivos Project Manager para que supervisen el correcto funcionamiento de forma previa a la realización del merge, con objeto de verificar que los cambios realizados no han afectado al conjunto del proyecto.
+
+### Codacy
+
+El control de la calidad del código fuente se ha efectuado mediante la plataforma Codacy, que se encuentra configurada conforme al repositorio común con el objetivo de medir la calidad del código desarrollado, así como otros aspectos que se consideran importante.
+
+Tras cada subida al repositorio, se produce un análisis profundo del código en la herramienta Codacy sobre la rama concreta implementada. De este análisis, se deben observar una serie de factores para que se considere como válida y cumpla con los criterios de calidad establecidos.
+
+Estos parámetros son:
+ * **Grade**: Visión general sobre la calidad de la build realizada. La nota obtenida debe ser C o superior para ser considerada válida.
+ * **Coverage**: Porcentaje del código que se encuentra cubierto por las pruebas desarrolladas. Debe ser superior al 60% para que se considere válida.
+ * **Duplication**: Cantidad de código duplicado en el proyecto. Debe ser inferior al 10% para que se considere válida.
+ * **Complex**: Cantidad de ficheros que se consideran complejos. Debe ser inferior al 10% para que se considere válida.
+ * **Issues**: Cantidad de problemas encontrados en el código fuente. Debe ser inferior al 50% para que se considere válida en función de la complejidad, objetivo y duración del proyecto. Idealmente, el porcentaje adecuado sería del 20%.
+
+En caso de una subida que no cumpla con los objetivos marcados, se deberá corregir este aspecto sobre la misma rama e implementar las refactorizaciones necesarias en función del informe emitido por Codacy.
+
+### Heroku
+
+El despliegue de la aplicación se realiza mediante la plataforma Heroku, mediante una configuración común para el repositorio conjunto del proyecto.
+
+Se realiza un único despliegue con todos los sistemas implementados integrados correctamente y probados en profundidad.
+
+Eventualmente, se permitirán despliegues alternativos de las ramas de tipo "develop", con objeto de probar en mayor profundidad los incrementos desarrollados de forma previa a la integración entre los equipos.
+
+Una vez desplegada la plataforma, todos los integrantes de los distintos equipo de desarrollo deben proceder con la realización de pruebas manuales en la versión desplegada, con el objetivo de comprobar el correcto funcionamiento de la aplicación.
+
+En el supuesto de una integración de nuevas funcionales futuras en el proyecto, se volvería a realizar un despliegue con dichas modificaciones. Los nuevos incrementos deben ser aprobadas por los diferentes equipos de desarrollo y se debe probar el funcionamiento del conjunto de forma previa a la realización del nuevo despliegue.
 
 # **Gestión de liberaciones, despliegue y entregas**
 
