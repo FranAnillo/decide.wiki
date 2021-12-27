@@ -75,6 +75,7 @@ Este es un documento para llevar los registros y acciones realizadas por el equi
   * Acuerdo 2021-04-02: Asignación de las tareas relativas a la implementación del proyecto correspondiente al M2
 
 ##Anexo I
+
 [TipoDeCommit] [FicheroModificado]
 [DescripcionModificacion]
 
