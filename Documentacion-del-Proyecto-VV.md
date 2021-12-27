@@ -66,7 +66,7 @@ Las votaciones binarias son un tipo de votaciones que dispone de una pregunta cu
 
 Para implementar este tipo de votaciones se han desarrollado dos modelos, "VotacionBinaria" y "RespuestaBinaria", siendo la implementación de dichos modelos la que se muestra a continuación:
 
-`
+~~~~
 class VotacionBinaria(models.Model):
     id = models.AutoField(primary_key=True)
     titulo = models.CharField(max_length=60)
@@ -76,7 +76,7 @@ class RespuestaBinaria(models.Model):
     id = models.AutoField(primary_key=True)
     votacionBinaria = models.ForeignKey(VotacionBinaria,on_delete = models.CASCADE)
     respuesta = models.BooleanField(choices =[(1,('Sí')),(0,('No'))])
-`
+~~~~
 
 En el caso de la votación binaria, se almacenan los siguientes campos: ID, Título y Descripción.
 
@@ -95,7 +95,7 @@ Las votaciones preferencia incluyen una o varias preguntas, teniendo cada uno de
 
 Para implementar este tipo de votaciones se han desarrollado cuatro modelos, "VotacionPreferencia", "PreguntaPreferencia", "OpcionRespuesta" y "RespuestaPreferencia", siendo la implementación de dichos modelos la que se muestra a continuación:
 
-`
+~~~~
 class VotacionPreferencia(models.Model):
     id = models.AutoField(primary_key=True)
     titulo = models.CharField(max_length=60)
@@ -115,7 +115,7 @@ class RespuestaPreferencia(models.Model):
     id = models.AutoField(primary_key=True)
     opcionRespuesta = models.ForeignKey(OpcionRespuesta,on_delete = models.CASCADE)
     orden_preferencia = models.PositiveIntegerField(blank=True, null=True)
-`
+~~~~
 
 En el caso de la votación preferencia, se almacenan los siguientes campos: ID, Título y Descripción.
 
