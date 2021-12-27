@@ -140,6 +140,28 @@ Esto métodos auxiliares permiten:
 
 # **Visión global del proceso de desarrollo**
 
+El proyecto actual esta conformado por una serie de equipos de que se integran entre si para la construcción de un sistema complejo y completo. Para ello, la organización se ha dividido en dos grupos que son encargados de la realización de distintos incrementos relacionados con algunos módulos del producto final. Para potenciar la comunicación entre los integrantes, ambos grupos han designado un coordinador, que será el encargado de recibir y emitir las comunicaciones necesarias entre ambos, así como orquestas las reuniones que se consideren oportunas para la consecución de los objetivos.
+
+Para la organización del código fuente, el almacenamiento del código fuente y el control de la actividad se ha acordado la utilización de GitHub a partir de un repositorio común con el proyecto base "Decide", obtenido mediante un fork desde el repositorio de la asignatura. Dentro del repositorio se establecen una rama de tipo "develop" para grupo, se establece un tablero canva para cada uno de ellos, y se conforma una wiki común con distintas páginas según el apartado a tratar y el grupo correspondiente.
+
+Para la emisión de los commits al repositorio común, se ha acordado un formato común que atiende a la siguiente estructura:
+
+[TipoDeCommit] [FicheroModificado] [DescripcionModificacion]
+
+Donde:
+
+ * [TipoDeCommit] es "Cambio/s", "Adición", "Eliminación" o "Actualización"
+ * [FicheroModificado] es el nombre del fichero cambiado
+ * [DescripcionModificacion] es un breve resumen de lo realizado en el commits
+
+A nivel interno, se ha elegido un Project Manager encargado del correcto avance del proyecto, así como de atender las necesidades que puedan surgirle a los diferentes integrantes del grupo. Para las distintas comunicaciones dentro del equipo, se ha habilitado un servidor de Discord, donde reflejar todas las notificaciones de interés y realizar las distintas reuniones que sean necesarias.
+
+Además, se han utilizado dos herramientas complementarias para el conjunto de los equipos, las cuales son:
+ * **Codacy**, que permite conocer el estado de la calidad del código fuente durante el desarrollo, evitando diferentes errores a causa de los llamados "malos olores". En función de los indicadores que presenta esta plataforma, se puede evitar un aumento considerable de la deuda técnica. Concretamente, este equipo de desarrollo marcó como objetivo la revisión de esta herramienta
+ con cada incremento  desarr llado*
+
+**Heroku**,
+
 # **Entorno de desarrollo**
 
 En el Equipo de Desarrollo han sido usados dos entornos desarrollo distintos. El primero de ellos corresponde a una instalación de Ubuntu nativa en el ordenador del desarrollador. El segundo trata de la utilización de una maquina virtual de Ubuntu en un sistema Windows.
