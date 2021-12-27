@@ -146,7 +146,9 @@ Para la organización del código fuente, el almacenamiento del código fuente y
 
 Para la emisión de los commits al repositorio común, se ha acordado un formato común que atiende a la siguiente estructura:
 
-[TipoDeCommit] [FicheroModificado] [DescripcionModificacion]
+[TipoDeCommit] [FicheroModificado] 
+
+[DescripcionModificacion]
 
 Donde:
 
@@ -184,7 +186,7 @@ El siguiente paso es poseer en nuestro equipo local el proyecto que se encuentra
 
 Una vez realizado este apartado, se procede con la instalación de los requisitos necesarios para el funcionamiento de la aplicación, los cuales se encuentran con dentro del fichero "requirements.txt", con la siguiente estructura:
 
-`
+~~~~
 Django==2.0.12
 pycryptodome==3.6.6
 djangorestframework==3.9.1
@@ -196,7 +198,7 @@ django-rest-swagger==2.2.0
 coverage==4.5.2
 django-nose==1.4.6
 jsonnet==0.12.1
-`
+~~~~
 
 Cada una de las líneas que aparecen corresponde con un módulo que se debe instalar, así como la versión necesario:
 
@@ -215,14 +217,14 @@ Para su ejecución e instalación, se utiliza el comando `pip install -r require
 
 Tras la instalación, debemos proceder con la base de datos local, cuyas credenciales se encontraran en el fichero "local_settings.py" y serán definidas mediante:
 
-`
+~~~~
 sudo su - postgres
 psql -c “create user decide with password ‘decide’”
 psql -c “create database decidedb owner decide”
 psql -c “ALTER ROLE decide CREATEDB”
 psql -c “ALTER USER decide CREATEDB”
 exit
-`
+~~~~
 
 Posteriormente, se debe crear un usuario para la aplicación "decide": `python3 ./manage.py createsuperuser`
 
@@ -244,12 +246,12 @@ Se realiza un push a la dicha rama: `git push heroku master`
 
 Se definen los parámetros por defectos en "settings.py":
 
-`
+~~~~
 BASEURL = 'https://TU URL'
 APIS = {}
 import django_heroku
 django_heroku.settings(locals())
-`
+~~~~
 
 Para finalizar, se incorporan dos nuevas líneas al fichero "requirements.txt":
  * django-heroku
@@ -258,6 +260,21 @@ Para finalizar, se incorporan dos nuevas líneas al fichero "requirements.txt":
 Para conectar con Heroku se crea un superusuario: `heroku run -a YOUR APP NAME "sh -c 'cd decide && python manage.py createsuperuser'"`
 
 # **Gestión de incidencias**
+
+El plan de gestión de incidencias se conforma de las pautas y actuaciones relativas a la realización de modificaciones o adiciones al subsistema desarrollado por parte del propio equipo de desarrollo.
+
+Se entiende como incidencia cualquier situación inesperada que pueda afectar a alguno de los integrantes del equipo, como son los fallos en los equipos informáticos, la pérdida del trabajo realizado, problemas de desarrollo para los cuales no se encuentra solución en un periodo justificable de tiempo y, en general, cualquier asunto que pueda dificultar el correcto progreso del proyecto.
+
+En el supuesto que algún integrante del equipo de desarrollo encontrara alguna situación reconocida como incidencia, el plan de gestión de incidencias recoge una guía para la creación, gestión y resolución de esta.
+
+1. Se procede a comunicar al Project Manager la apertura de una incidencia por alguno de los canales escritos habilitados para tal efecto. Esta comunicación irá acompañada de una breve explicación de la situación que atenderá a la siguiente plantilla:
+
+|Generador de la incidencia |Miembro del equipo de desarrollo |
+|Motivo de la creación de la incidencia |Descripción breve de la incidencia interna |
+|Sección del código afectada |Ruta y nombre de los ficheros afectados, si los hubiese |
+|Propuesta de solución |Posible solución que propone el integrante del equipo de desarrollo |
+|Miembros propuestos para la resolución |Listado de integrantes que se estima son necesarios para la resolución |
+|Prioridad estimada |Importancia de la resolución [Alta, Media, Baja] |
 
 # **Gestión del código fuente**
 
