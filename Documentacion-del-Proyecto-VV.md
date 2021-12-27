@@ -67,12 +67,20 @@ Las votaciones binarias son un tipo de votaciones que dispone de una pregunta cu
 Para implementar este tipo de votaciones se han desarrollado dos modelos, "VotacionBinaria" y "RespuestaBinaria", siendo la implementación de dichos modelos la que se muestra a continuación:
 
 `
-Code
+class VotacionBinaria(models.Model):
+    id = models.AutoField(primary_key=True)
+    titulo = models.CharField(max_length=60)
+    descripcion = models.TextField()
+
+class RespuestaBinaria(models.Model):
+    id = models.AutoField(primary_key=True)
+    votacionBinaria = models.ForeignKey(VotacionBinaria,on_delete = models.CASCADE)
+    respuesta = models.BooleanField(choices =[(1,('Sí')),(0,('No'))])
 `
 
-En el caso de la votación binaria, se almacenan los siguientes campos: X, Y, Z.
+En el caso de la votación binaria, se almacenan los siguientes campos: ID, Título y Descripción.
 
-En el caso de la respuesta binaria, se almacenan los siguientes campos: X, Y, Z.
+En el caso de la respuesta binaria, se almacenan los siguientes campos: ID, Votación Binaria asociada y Respuesta.
 
 Además, se ha procedido a la implementación de distintos métodos auxiliares que permiten realizar diferentes operaciones con los modelos, con objeto de facilitar el trabajo del resto de subsistemas.
 
@@ -88,16 +96,34 @@ Las votaciones preferencia incluyen una o varias preguntas, teniendo cada uno de
 Para implementar este tipo de votaciones se han desarrollado cuatro modelos, "VotacionPreferencia", "PreguntaPreferencia", "OpcionRespuesta" y "RespuestaPreferencia", siendo la implementación de dichos modelos la que se muestra a continuación:
 
 `
-Code
+class VotacionPreferencia(models.Model):
+    id = models.AutoField(primary_key=True)
+    titulo = models.CharField(max_length=60)
+    descripcion = models.TextField()
+
+class PreguntaPreferencia(models.Model):
+    id = models.AutoField(primary_key=True)
+    votacionPreferencia = models.ForeignKey(VotacionPreferencia,on_delete = models.CASCADE)
+    textoPregunta = models.CharField(max_length=50)
+
+class OpcionRespuesta(models.Model):
+    id = models.AutoField(primary_key=True)
+    preguntaPreferencia = models.ForeignKey(PreguntaPreferencia,on_delete = models.CASCADE)
+    nombre_opcion = models.CharField(max_length=100)
+
+class RespuestaPreferencia(models.Model):
+    id = models.AutoField(primary_key=True)
+    opcionRespuesta = models.ForeignKey(OpcionRespuesta,on_delete = models.CASCADE)
+    orden_preferencia = models.PositiveIntegerField(blank=True, null=True)
 `
 
-En el caso de la votación preferencia, se almacenan los siguientes campos: X, Y, Z.
+En el caso de la votación preferencia, se almacenan los siguientes campos: ID, Título y Descripción.
 
-En el caso de la pregunta preferencia, se almacenan los siguientes campos: X, Y, Z.
+En el caso de la pregunta preferencia, se almacenan los siguientes campos: ID, el texto de la Pregunta y la Votación Preferencia asociada.
 
-En el caso de la opción respuesta, se almacenan los siguiente campos: X, Y, Z.
+En el caso de la opción respuesta, se almacenan los siguiente campos: ID, Nombre de la Opción y la Pregunta Preferencia asociadad.
 
-En el caso de la respuesta preferencia, se almacenan los siguientes campos: X, Y, Z.
+En el caso de la respuesta preferencia, se almacenan los siguientes campos: ID, el Orden de Preferencia y la Opción Respuesta asociada.
 
 Además, se ha procedido a la implementación de distintos métodos auxiliares que permiten realizar diferentes operaciones con los modelos, con objeto de facilitar el trabajo del resto de subsistemas.
 
@@ -210,6 +236,27 @@ Para finalizar, se incorporan dos nuevas líneas al fichero "requirements.txt":
 
 Para conectar con Heroku se crea un superusuario: `heroku run -a YOUR APP NAME "sh -c 'cd decide && python manage.py createsuperuser'"`
 
+# **Gestión de incidencias**
+
+# **Gestión del código fuente**
+
+# **Gestión de la construcción e integración continua**
+
+# **Gestión de liberaciones, despliegue y entregas**
+
 # **Ejercicio de propuesta de cambio**
 
 # **Conclusiones y trabajo futuro**
+
+Tras la realización del proyecto, podemos concluir una serie de aspectos en base a las experiencias adquiridas:
+ * El uso de herramientas web como Doodle facilita en gran medida encontrar una fecha y hora común para realizar una reunión, maximizando la asistencia de los integrantes del grupo.
+ * El uso de GitHub permite una gran organización de las tareas y competencias de cada persona, de forma que se optimiza el trabajo por realizar, además de permitir a otros componentes del Equipo de Desarrollo conocer el avance de las tareas de forma rápida y eficaz.
+ * La integración entre distintos equipos nos ha permitido empatizar en mayor medida a la hora de realizar el código, promoviendo buenas prácticas como el uso de comentarios y la claridad del código fuente, de cara a que otros equipos tuvieran facilidades a la hora de realizar la integración con nuestro sistema.
+
+Por otro lado, aun se presenta aspectos que se deben refinar con objeto de perfeccionar las prácticas.
+
+El primero de los aspectos sería aumentar la concentración de los integrantes a la hora de realizar el desarrollo. El programar en equipo otorga distintas ventajas, como observar aspectos erróneos desde el exterior o dar soporte en algunas cuestiones desconocidas. Sin embargo, al encontrarse en compañía también aumentan las posibilidades de distracción en el grupo.
+
+Otro aspecto relevante sería la integración de la configuración en un sistema Windows, ya que la mayoría de los integrantes mantienen un equipo con dicho sistema operativo, de forma que realizar una partición del disco o crear una máquina virtual, aunque sirve para completar el objetivo, supone una enorme disminución del rendimiento, provocando que se prolonguen los tiempos estimados para cada tarea.
+
+Aún así, el trabajo realizado por el grupo ha sido satisfactorio, mostrándose interesados por el correcto avance del proyecto, promoviendo la colaboración y la ayuda dentro entre sus integrantes y logrando finalmente los objetivos marcados.
