@@ -422,6 +422,38 @@ En el supuesto de una integración de nuevas funcionales futuras en el proyecto,
 
 # **Gestión de liberaciones, despliegue y entregas**
 
+### Proceso de liberación
+
+En virtud de los conceptos básicos de FLOSS, el software que estamos desarrollando en este proyecto se define como software libre, puesto que las personas que participan en su desarrollo tienen libertades esenciales, como son la libertad de estudiar el funcionamiento del programa, teniendo acceso al código fuente sin restricciones, y permitiendo su modificación para la implementación de nuevas funcionalidad o o la edición de las ya existentes.
+
+De la misma forma, se cumplen los preceptos del software libre para la redistribución del código fuente que se esta desarrollando, al igual que se ha hecho para obtener el proyecto base sobre el que se trabaja.
+
+Siendo un proyecto público en la plataforma de GitHub, se cumple el principio de distribución de copias a terceros, pues cualquier usuario puede acceder al repositorio y almacenar su contenido o trabajar a partir del mismo. Con esto, se beneficia a la comunidad, permitiendo la aportación de ideas y mejorando diversos aspectos como son el rendimiento, la calidad del código o los aspectos visuales.
+
+La liberación del software se realiza una vez todos los equipos han integrados sus diferentes incrementos en la rama principal, ya probados y con todas las incompatibilidades resueltas.
+
+La licencia del software, contrato entre el propietario de los derechos de explotación y el usuario final, es de tipo permisivo (GPL-Like), siendo esta licencia la que gobierna el uso, la redistribución, el acceso al código fuente y la monetización.
+
+### Proceso de despliegue
+
+### Proceso de entregas
+
+La entrega final del proyecto se realiza una vez todos los módulos han sido correctamente probados e integrados en la rama principal, verificando el correcto funcionamiento de la aplicación en su conjunto. Cada equipo entrega su versión definitiva junto con la documentación generada.
+
+De forma previa a la entrega se realizan revisiones finales independientes de cada incremento desarrollado mediante pruebas de funcionamiento, quedando comprobado el funcionamiento y evitando posibles conflictos a la hora de integrar distintas ramas.
+
+### Política de nombrado e identificación de los entregables
+
+Con el objetivo de mantener cierta organización en los elementos entregados, así como facilitar la búsqueda de estos, si fuera necesario, se ha establecido una política de nombrado e identificación de los entregables, que atiende a la siguiente estructura:
+
+ * Entregable-[Identificador]-[Versión]-[Fecha]
+
+Donde:
+ * Identificador es un número único identificable, que va siendo incrementado con cada entregable realizado
+ * Versión es un número decimal que va variando conforme a los cambios que se realizan en el entregable. Por defecto sería, 1.0.
+ * Fecha corresponde al momento en que se da por finalizada la primera versión de la entrega a realizar y no se modifica aunque haya cambios menores a posteriori, pues para eso existe el campo Versión.
+ * Ejemplo: Entergable-01-1.0-281221
+
 # **Ejercicio de propuesta de cambio**
 
 # **Conclusiones y trabajo futuro**
