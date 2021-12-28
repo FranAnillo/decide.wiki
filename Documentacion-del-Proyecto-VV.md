@@ -436,6 +436,18 @@ La licencia del software, contrato entre el propietario de los derechos de explo
 
 ### Proceso de despliegue
 
+Referente al despliegue de la aplicación, se debe diferenciar entre el despliegue en local y el despliegue remoto o en la nube.
+
+Cada integrante de los equipos de desarrollo tiene las herramientas suficientes para proceder con el despliegue de forma local en su equipo y mediante una configuración personalizada. 
+
+Por otro lado, se realiza un despliegue remoto en un servidor de internet para que cualquier usuario pueda acceder a la plataforma sin necesidad de realizar ninguna configuración concreta. Para ello, se realiza una configuración general que permite el funcionamiento en cualquier equipo una vez se han realizado las diferentes integraciones entre los equipos de desarrollo.
+
+Para esto, se ha decidido utilizar la plataforma Heroku. Para realizar el despliegue se deben tener en cuenta los siguientes aspectos:
+ * Se debe crear un fichero "Procfile" en la carpeta del proyecto.
+ * Se debe modificar el fichero "settings.py"
+ * Se debe modificar el fichero "requirements.py"
+ * Se debe crear el fichero "runtime.txt"
+
 ### Proceso de entregas
 
 La entrega final del proyecto se realiza una vez todos los módulos han sido correctamente probados e integrados en la rama principal, verificando el correcto funcionamiento de la aplicación en su conjunto. Cada equipo entrega su versión definitiva junto con la documentación generada.
