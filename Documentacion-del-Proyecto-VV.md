@@ -314,6 +314,40 @@ En el supuesto que algún integrante del equipo de desarrollo encontrara alguna 
 
 # **Gestión de cambios**
 
+El plan de gestión de cambios esta compuesto por el conjunto de proccedimiento y acciones relativas a la solicitud y realización de adiciones o modificaciones a los distintos modulos que se implementan en el proyecto, por parte de los otros agentes implicados en el desarrollo.
+
+En el supuesto que alguno de los integrantes del equipo de desarrollo detectará la necesidad de implementar un cambio en el módulo asignado a otro de los grupos, el plan de gestión de cambios recoge una guía para la creación, gestión y resolución de este.
+
+1. Se comunica al Coordinador del equipo de desarrollo la necesidad de solicitar un cambio en el módulo del otro grupo. Dicho Coordinador establece contacto con el Coordinador del grupo afectado mediante alguno de los canales habilitados a tal efecto.
+
+2. A continuación, se introduce la solicitud de cambio en el tablero del grupo afectado por la solicitud. Dicha 'issue' debe exponer la situación con suficiente claridad, así como recoger el problema fundamental y alguna posible solución.
+
+3. Una vez recibida la solicitud de cambio, el grupo que debe implementar la solución procederá a reunirse para estudiar la situación. A dicha reunión deberá ser invitado el Coordinador del grupo que emite la solicitud, con objeto de profundizar en la explicación si fuese necesario. Una vez finalizado el debate, el grupo afectado procederá a cumplimentar la siguiente plantilla:
+
+| Plantilla | Reunión de Cambio |
+| ---- | ---- |
+| Fecha de reunión | Fecha en la que se realiza la reunión |
+| Cambio | Identificador del cambio que se trata en la reunión |
+| Descripción del cambio | Descripción del cambio a realizar |
+| Tiempo estimado de resolución | Tiempo estimado que se tardará en aplicar el cambio |
+| Asistentes | Listado de asistentes |
+| Propuesta de solución | Posible solución que propone el equipo solicitante |
+| Miembros propuestos para la resolución | Listado de integrantes asignados a la solución |
+| Prioridad estimada | Importancia de la resolución según el equipo de desarrollo [Alta, Media, Baja ] |
+
+4. Siguiendo las pautas, las personas encargadas de aplicar el cambio crearán la rama correspondiente en el repositorio.
+
+5. Una vez completado el cambio y, por tanto, resuelta la solicitud, se deberá cumplimentar el siguiente informe con toda la información relevante:
+
+| Plantilla | Resolución de cambio |
+| ---- | ---- |
+| Fecha de resolución | Fecha en la que se implementa el cambio |
+| Tiempo real empleado | Sumatorio total del tiempo empleado por parte de todos los integrantes encargados del cambio |
+| Solución implementada | Descripción detallada de la solución realizada para resolver la solicitud de cambio |
+| Sección de código afectada | Ruta y nombre de los ficheros afectados, si los hubiese |
+
+6. Por último, el Coordinador del grupo afectado comunicará al Coordinador del grupo solicitante que la solicitud de cambio ha sido resuelta, quien a su vez lo notificará a su equipo de desarrollo. Además, el Coordinador del grupo afectado trasladará la 'issue' creada a la columna de 'Done'.
+
 # **Gestión del código fuente**
 
 La gestión del código fuente viene determinada por dos vertientes principales: la estrategia de ramas y la política de commits.
