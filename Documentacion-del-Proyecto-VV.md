@@ -48,9 +48,9 @@ Quinto
 
 Sexto
 
-En función de lo acordad, el diagrama de entidades termina de la siguiente forma:
+En función de lo acordado, el diagrama de entidades termina de la siguiente forma:
 
-[ Diagrama ]
+![Diagrama de modelado](https://user-images.githubusercontent.com/56021993/147780807-11e71237-659f-4a82-8596-2cabd7e92cda.png)
 
 Tras esto, se procedió con el desarrollo del código necesario, estando este dividido para que todos tuviesen una carga de trabajo equitativa. Tras el reparto, el desarrollo transcurrió sin ninguna incidencia relevante. Gracias al buen ambiente de trabajo, los distintos integrantes del equipo no tuvieron problemas en solicitar ayuda o prestarla a quien la necesitase.
 
