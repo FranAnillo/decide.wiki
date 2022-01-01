@@ -12,7 +12,7 @@
 
 # **Gestión de cambios**
 
-El plan de gestión de cambios esta compuesto por el conjunto de proccedimiento y acciones relativas a la solicitud y realización de adiciones o modificaciones a los distintos modulos que se implementan en el proyecto, por parte de los otros agentes implicados en el desarrollo.
+El plan de gestión de cambios está compuesto por el conjunto de procedimiento y acciones relativas a la solicitud y realización de adiciones o modificaciones a los distintos módulos que se implementan en el proyecto, por parte de los otros agentes implicados en el desarrollo.
 
 En el supuesto que alguno de los integrantes del equipo de desarrollo detectará la necesidad de implementar un cambio en el módulo asignado a otro de los grupos, el plan de gestión de cambios recoge una guía para la creación, gestión y resolución de este.
 
