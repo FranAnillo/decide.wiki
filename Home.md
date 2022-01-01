@@ -75,9 +75,9 @@ La estructura de los commits responderá a la siguiente formula:
 
 Donde:
 
-[TipoDeCommit] es "Cambio/s", "Adición", "Eliminación" o "Actualización"
-[FicheroModificado] es el nombre del fichero cambiado
-[DescripcionModificacion] es un breve resumen de lo realizado en el commits
+ * [TipoDeCommit] es "Cambio/s", "Adición", "Eliminación" o "Actualización"
+ * [FicheroModificado] es el nombre del fichero cambiado
+ * [DescripcionModificacion] es un breve resumen de lo realizado en el commits
 
 # **Gestión de la construcción e integración continua**
 
