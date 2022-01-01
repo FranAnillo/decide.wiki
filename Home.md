@@ -77,7 +77,7 @@ Donde:
 
  * [TipoDeCommit] es "Cambio/s", "Adición", "Eliminación" o "Actualización"
  * [FicheroModificado] es el nombre del fichero cambiado
- * [DescripcionModificacion] es un breve resumen de lo realizado en el commits
+ * [DescripcionModificacion] es un breve resumen de lo realizado en el commits en el que se describa lo que ha ganado la aplicación con la modificación
 
 # **Gestión de la construcción e integración continua**
 
