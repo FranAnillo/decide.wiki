@@ -122,7 +122,7 @@ En el supuesto de una integración de nuevas funcionales futuras en el proyecto,
 
 ### Proceso de liberación
 
-En virtud de los conceptos básicos de FLOSS, el software que estamos desarrollando en este proyecto se define como software libre, puesto que las personas que participan en su desarrollo tienen libertades esenciales, como son la libertad de estudiar el funcionamiento del programa, teniendo acceso al código fuente sin restricciones, y permitiendo su modificación para la implementación de nuevas funcionalidad o o la edición de las ya existentes.
+En virtud de los conceptos básicos de FLOSS, el software que estamos desarrollando en este proyecto se define como software libre, puesto que las personas que participan en su desarrollo tienen libertades esenciales, como son la libertad de estudiar el funcionamiento del programa, teniendo acceso al código fuente sin restricciones, y permitiendo su modificación para la implementación de nuevas funcionalidades o la edición de las ya existentes.
 
 De la misma forma, se cumplen los preceptos del software libre para la redistribución del código fuente que se esta desarrollando, al igual que se ha hecho para obtener el proyecto base sobre el que se trabaja.
 
