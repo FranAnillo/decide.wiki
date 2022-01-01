@@ -124,7 +124,7 @@ En el supuesto de una integración de nuevas funcionales futuras en el proyecto,
 
 En virtud de los conceptos básicos de FLOSS, el software que estamos desarrollando en este proyecto se define como software libre, puesto que las personas que participan en su desarrollo tienen libertades esenciales, como son la libertad de estudiar el funcionamiento del programa, teniendo acceso al código fuente sin restricciones, y permitiendo su modificación para la implementación de nuevas funcionalidades o la edición de las ya existentes.
 
-De la misma forma, se cumplen los preceptos del software libre para la redistribución del código fuente que se esta desarrollando, al igual que se ha hecho para obtener el proyecto base sobre el que se trabaja.
+De la misma forma, se cumplen los preceptos del software libre para la redistribución del código fuente que se está desarrollando, al igual que se ha hecho para obtener el proyecto base sobre el que se trabaja.
 
 Siendo un proyecto público en la plataforma de GitHub, se cumple el principio de distribución de copias a terceros, pues cualquier usuario puede acceder al repositorio y almacenar su contenido o trabajar a partir del mismo. Con esto, se beneficia a la comunidad, permitiendo la aportación de ideas y mejorando diversos aspectos como son el rendimiento, la calidad del código o los aspectos visuales.
 
@@ -161,5 +161,5 @@ Con el objetivo de mantener cierta organización en los elementos entregados, as
 Donde:
  * Identificador es un número único identificable, que va siendo incrementado con cada entregable realizado
  * Versión es un número decimal que va variando conforme a los cambios que se realizan en el entregable. Por defecto sería, 1.0.
- * Fecha corresponde al momento en que se da por finalizada la primera versión de la entrega a realizar y no se modifica aunque haya cambios menores a posteriori, pues para eso existe el campo Versión.
+ * Fecha corresponde al momento en que se da por finalizada la primera versión de la entrega a realizar y no se modifica, aunque haya cambios menores a posteriori, pues para eso existe el campo Versión.
  * Ejemplo: Entergable-01-1.0-281221
