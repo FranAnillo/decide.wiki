@@ -83,7 +83,13 @@ jsonnet==0.12.1
 
 Para su instalación, se ejecutarán los siguiente comando:
 * Instalación de wheel: `pip install wheel`
-* Instalación del "requirements.txt": `pip install -r requirements.txt`
+* Instalación del "requirements.txt" : `pip install -r requirements.txt`
+
+Ahora se configurará la base de datos local creando el usuario y dicha base de datos donde crearemos el usuario y el nombre de la base de datos:
+* Para iniciar sesión como usuario postgres: `sudo su -postgres`
+* Creación de usuario con su correspondiente contraseña: `psql -c "create user decide with password 'decide'"`
+* Creación de la base de datos asociada a ese usuario: `psql -c "create database decidedb owner decide"`
+* Para salir de postgres: `exit`
 
 
 
