@@ -49,6 +49,13 @@ Su implementación se ha realizado dentro de la función dhont(), que recibe com
 
 # **Entorno de desarrollo**
 
+Dentro del equipo de desarrollo se han usado dos entornos distintos para el desarrollo del proyecto. El primer entorno corresponde a una instalación de Ubuntu 20.04 LTS en un disco duro. El segundo entorno es Windows Subsystem for Linux (WSL) que es una máquina virtual de Ubuntu dentro de un sistema Windows.
+
+Como editor del código del proyecto se ha utilizado Visual Studio Code ya que es un editor fácil de usar que permite gestionar el código desarrollado fácilmente y se integra perfectamente con el manejo de ramas de git.
+
+Para la instalación de Decide, en primer lugar se ha creado un entorno virtual de Python con su lenguaje de programación. 
+
+
 # **Ejercicio de propuesta de cambio**
 
 # **Conclusiones y trabajo futuro**
