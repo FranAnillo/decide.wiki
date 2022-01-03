@@ -45,6 +45,7 @@ El algoritmo de la ley d'Hont es un método de promedio mayor que se utiliza com
 
 Su implementación se ha realizado dentro de la función dhont(), que recibe como parámetros "seats", que se identifica con la cantidad de escaños que se van a repartir en la votación y "options", el cual contiene una lista de diccionarios con los nombres, identificadores y número de votos de los partidos participantes en la votación. El algoritmo iterará según el número de escaños que tenga que repartir y una vez obtenido el resultado dará una lista de diccionarios, en el que se mostrará el "options" previamente descrito y el número de escaños que ha obtenido ese partido mediante el atributo "postproc".
 
+
 # **Visión global del proceso de desarrollo**
 
 
@@ -103,6 +104,13 @@ Por último, ya estaría todo preparado para proceder a la ejecución:
 * `./manage.py runserver`
 
 # **Gestión de incidencias**
+
+Para gestionar las incidencias que pudieran surgir durante la realización del proyecto se realizó un plan de gestión de incidencias con el fin de conocer y saber cómo actuar ante la aparición de una incidencia.
+
+El equipo definió como una incidencia cualquier hecho o situación que pueda repercutir en cualquier miembro del equipo y que pueda afectar en la realización de alguna de las tareas a realizar como podrían ser fallos en el entorno de trabajo, complicación en la realización de alguna de las tareas, abandono por parte de algún miembro del equipo.
+
+A continuación se expondrá el proceso que el equipo seguirá para la creación de incidencias, gestión y resolución.
+ 1. ghbrebgt
 
 # **Gestión del código fuente**
 
