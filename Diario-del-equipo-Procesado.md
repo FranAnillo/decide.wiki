@@ -31,5 +31,15 @@ Este es un documento para llevar los registros y acciones realizadas por el equi
 * Acuerdos tomados:
   * Acuerdo 2021-01-01: Se establece el nombre del equipo como Decide-Part-Maroma.
   * Acuerdo 2021-01-02: Se establecen Whatsapp y Discord como los medios de comunicación entre los miembros del equipo.
-  * Acuerdo 2021-01-03: Se establecen la gestión de conflictos dentro del Acta Fundacional entre todos los miembros del equipo.
+  * Acuerdo 2021-01-03: Se establece la gestión de conflictos dentro del acta fundacional entre todos los miembros del equipo.
 
+## ACTA 2021-02
+* Asistentes:
+  * Caparrós López, Paula
+  * Pozas Delgado-Brackenbury, Luis
+  * Rodríguez Camino, Diego Miguel
+  * Rodríguez Holgado, Gonzalo
+  * Salas Castizo, Rafael
+* Acuerdos tomados:
+  * Acuerdo 2021-01-01: Se identifican las tareas a realizar para la entrega M2.
+  * Acuerdo 2021-01-02: Se establece el alcance que tendrá el proyecto de acuerdo a las funciones que se vayan a implementar. 
