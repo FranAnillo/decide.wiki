@@ -91,7 +91,15 @@ Ahora se configurará la base de datos local creando el usuario y dicha base de 
 * Creación de la base de datos asociada a ese usuario: `psql -c "create database decidedb owner decide"`
 * Para salir de postgres: `exit`
 
+Posteriormente se debe crear un usuario para la aplicación decide dentro de la carpeta decide:
+* `./manage.py createsuperuser`
 
+Ejecutamos las migraciones que la aplicación necesita para su correcto funcionamiento:
+* `./manage.py makemigrations`
+* `./manage.py migrate`
+
+Por último, ya estaría todo preparado para proceder a la ejecución:
+* `./manage.py runserver
 
 # **Ejercicio de propuesta de cambio**
 
