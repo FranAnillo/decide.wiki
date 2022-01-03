@@ -110,9 +110,16 @@ Para gestionar las incidencias que pudieran surgir durante la realización del p
 El equipo definió como una incidencia cualquier hecho o situación que pueda repercutir en cualquier miembro del equipo y que pueda afectar en la realización de alguna de las tareas a realizar como podrían ser fallos en el entorno de trabajo, complicación en la realización de alguna de las tareas, abandono por parte de algún miembro del equipo.
 
 A continuación se expondrá el proceso que el equipo seguirá para la creación de incidencias, gestión y resolución.
- 1. ghbrebgt
 
 # **Gestión del código fuente**
+
+Para la gestión del código fuente, se han aplicado una serie de directrices definidas entre todos los miembros del equipo. Se ha utilizado Github como repositorio para nuestro proyecto, Git para el sistema de control de versiones y Visual Studio Code para la edición del texto y código.
+
+Para llevar a cabo la gestión del código, se acordó con el otro equipo de trabajo lo siguiente:
+
+En el repositorio existe una rama master del que se crean dos ramas correspondientes a los dos equipos de trabajo y del cual, cada miembro de los equipos irá creando sus ramas para el desarrollo de las implementaciones a realizar. Sólo se modificarán cosas sobre la rama del equipo si se ha consultado previamente con los miembros del equipo. 
+
+Dentro del repositorio hay dos proyectos distintos, uno para cada equipo, en el que se crearán sus respectivas issues. Éstas issues son gestionados por su correspodiente equipo en el que cada miembro irá creando las issues necesarias durante el desarrollo de sus tareas. Cada issue tendrá un título, una descripción (si procede), la asignación de las personas que la van a realizar y una etiqueta para saber de qué tipo es la issue. Aquí se encuentra nuestro tablero de <a href="https://github.com/FranAnillo/decide/projects/1"> issues</a>
 
 # **Ejercicio de propuesta de cambio**
 
