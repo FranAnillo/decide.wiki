@@ -22,7 +22,12 @@ Este es un documento para llevar los registros y acciones realizadas por el equi
 
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 ## ACTA 2021-01
-* Asistentes: A, B, C
+* Asistentes:
+  * Caparrós López, Paula
+  * Pozas Delgado-Brackenbury, Luis
+  * Rodríguez Camino, Diego Miguel
+  * Rodríguez Holgado, Gonzalo
+  * Salas Castizo, Rafael
 * Acuerdos tomados:
   * Acuerdo 2021-01-01: redacción del acuerdo
 ..
