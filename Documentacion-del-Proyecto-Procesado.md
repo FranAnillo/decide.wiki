@@ -99,7 +99,7 @@ Ejecutamos las migraciones que la aplicación necesita para su correcto funciona
 * `./manage.py migrate`
 
 Por último, ya estaría todo preparado para proceder a la ejecución:
-* `./manage.py runserver
+* `./manage.py runserver`
 
 # **Ejercicio de propuesta de cambio**
 
