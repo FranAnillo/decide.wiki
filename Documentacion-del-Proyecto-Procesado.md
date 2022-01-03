@@ -81,6 +81,12 @@ django-nose==1.4.6
 jsonnet==0.12.1
 ~~~~
 
+Para su instalación, se ejecutarán los siguiente comando:
+* Instalación de wheel: `pip install wheel`
+* Instalación del "requirements.txt": `pip install -r requirements.txt`
+
+
+
 # **Ejercicio de propuesta de cambio**
 
 # **Conclusiones y trabajo futuro**
