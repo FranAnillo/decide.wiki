@@ -121,10 +121,9 @@ En el repositorio existe una rama master del que se crean dos ramas correspondie
 
 Dentro del repositorio hay dos proyectos distintos, uno para cada equipo, en el que se crearán sus respectivas issues. Éstas issues son gestionados por su correspodiente equipo en el que cada miembro irá creando las issues necesarias durante el desarrollo de sus tareas. Cada issue tendrá un título, una descripción (si procede), la asignación de las personas que la van a realizar y una etiqueta para saber de qué tipo es la issue. Aquí se encuentra nuestro tablero de <a href="https://github.com/FranAnillo/decide/projects/1"> issues</a>.
 
-Para implementar una funcionalidad, se creará una rama a partir de la rama de cada equipo la cual tendra que tener el siguiente formato: feature/PP-NN, siendo PP post-procesado y NN el número de la tarea a realizar, la cual viene indicada en el tablero de projects. Luego habrá otro tipo de ramas, que serán para arreglar bugs que puedan surgir al unir las partes de los diferentes miembros del equipo en la rama de equipo, las cuales tendrán el siguiente formato: hotfix/NOMBRE, donde NOMBRE es la parte que se habrá arreglado.
+Para implementar una funcionalidad, se creará una rama a partir de la rama de cada equipo la cual tendra que tener el siguiente formato: feature/PP-NN, siendo PP post-procesado y NN el número de la tarea a realizar, la cual viene indicada en el tablero de projects. Nuestro equipo decidió que se crearían diferentes ramas para funcionalidades y para los test de prueba de las funciones. Luego habrá otro tipo de ramas, que serán para arreglar bugs que puedan surgir al unir las partes de los diferentes miembros del equipo en la rama de equipo, las cuales tendrán el siguiente formato: hotfix/NOMBRE, donde NOMBRE es la parte que se habrá arreglado.
 
-
-
+Para mergear las ramas creadas a partir de las ramas de equipo, primero se debe asegurar de que todos los test de prueba que se hayan creado se ejecutan correctamente sin reportar ningún fallo. Si está todo correcto, se realiza un commit con su correspondiente mensaje y se realiza una pull request, en la que debe aparecer un título, una breve descripción (si procede) de lo realizado, asignarle las personas que hayan trabajo en esa implementación y, por último, se asignarán a dos revisores para que revisen la pull request. Si está correcto el trabajo realizado, se aceptará la revisión y otro miembro del equipo, una vez se hayan hecho las dos revisiones, aceptará la pull request.
 
 
 # **Ejercicio de propuesta de cambio**
