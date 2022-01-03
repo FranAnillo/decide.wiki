@@ -125,6 +125,7 @@ Para implementar una funcionalidad, se creará una rama a partir de la rama de c
 
 Para mergear las ramas creadas a partir de las ramas de equipo, primero se debe asegurar de que todos los test de prueba que se hayan creado se ejecutan correctamente sin reportar ningún fallo. Si está todo correcto, se realiza un commit con su correspondiente mensaje y se realiza una pull request, en la que debe aparecer un título, una breve descripción (si procede) de lo realizado, asignarle las personas que hayan trabajo en esa implementación y, por último, se asignarán a dos revisores para que revisen la pull request. Si está correcto el trabajo realizado, se aceptará la revisión y otro miembro del equipo, una vez se hayan hecho las dos revisiones, aceptará la pull request.
 
+Para la realización de los commits, no se definió que tuviese que tener una forma en concreto pero los miembros del equipo que debía tener, al menos, un título descriptivo que dejase claro lo que subía ese commit y una pequeña descripción en caso de que fuese necesario. Se utilizó el mismo formato tanto para los commits que fuesen de funcionalidad como para los de realización de los test.
 
 # **Ejercicio de propuesta de cambio**
 
