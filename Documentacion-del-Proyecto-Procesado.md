@@ -67,7 +67,8 @@ Posteriormente, se creará una carpeta la cual va contener nuestro proyecto de g
 
 Una vez hecho esto, se necesita instalar los requisitos para el funcionamiento del proyecto y para ello, se instalará el fichero "requirements.txt" que tiene la siguiente estructura:
 
-`Django==2.0.12
+~~~~
+Django==2.0.12
 pycryptodome==3.6.6
 djangorestframework==3.9.1
 django-cors-headers==2.1.0
@@ -77,7 +78,8 @@ psycopg2-binary==2.8.6
 django-rest-swagger==2.2.0
 coverage==4.5.2
 django-nose==1.4.6
-jsonnet==0.12.1`
+jsonnet==0.12.1
+~~~~
 
 # **Ejercicio de propuesta de cambio**
 
