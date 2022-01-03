@@ -53,7 +53,9 @@ Dentro del equipo de desarrollo se han usado dos entornos distintos para el desa
 
 Como editor del código del proyecto se ha utilizado Visual Studio Code ya que es un editor fácil de usar que permite gestionar el código desarrollado fácilmente y se integra perfectamente con el manejo de ramas de git.
 
-Para la instalación de Decide, en primer lugar se ha creado un entorno virtual de Python con su lenguaje de programación. 
+Para la instalación de Decide, en primer lugar se ha creado un entorno virtual de Python con su lenguaje de programación. Para ello, primero se ha realizado actualizado la lista de paquetes disponible y posteriormente se ha creado en entorno virtual con los siguiente comandos:
+* `sudo apt-get update`
+* `python3 -m venv NOMBRE_ENTORNO_VIRTUAL`
 
 
 # **Ejercicio de propuesta de cambio**
