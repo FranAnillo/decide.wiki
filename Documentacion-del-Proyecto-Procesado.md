@@ -35,6 +35,10 @@ Soportar diferentes tipos de votación: lograr que el módulo de postprocesado s
 * **Aplicar el algoritmo de votación por la regla de hamilton**: se trata de un tipo de votación que se emplea para repartir los escaños. Con este método se comienza asignando a cada opción su cuota inferior. El resto de los escaños se van asignando uno a uno a las opciones cuya cuota tiene mayor resto decimal.
 
 # **Descripción del sistema**
+A continuación, se describirá las funciones implementadas por parte de cada miembro del equipo.
+
+**Algoritmo de la ley d'Hont**
+
 
 # **Visión global del proceso de desarrollo**
 
