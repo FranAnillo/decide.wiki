@@ -54,8 +54,14 @@ Dentro del equipo de desarrollo se han usado dos entornos distintos para el desa
 Como editor del código del proyecto se ha utilizado Visual Studio Code ya que es un editor fácil de usar que permite gestionar el código desarrollado fácilmente y se integra perfectamente con el manejo de ramas de git.
 
 Para la instalación de Decide, en primer lugar se ha creado un entorno virtual de Python con su lenguaje de programación. Para ello, primero se ha realizado actualizado la lista de paquetes disponible y posteriormente se ha creado en entorno virtual con los siguiente comandos:
-* `sudo apt-get update`
-* `python3 -m venv NOMBRE_ENTORNO_VIRTUAL`
+* Actualizamos la lista de paquetes: `sudo apt-get update`
+* Creamos el entorno virtual de Python: `python3 -m venv NOMBRE_ENTORNO_VIRTUAL`
+Para activar el entorno virtual se ejecuta el siguiente comando:
+* `source NOMBRE_ENTORNO_VIRTUAL/bin/activate`
+Posteriormente, se creará una carpeta la cual va contener nuestro proyecto de github clonado, para lo cual se hará lo siguiente:
+* Creación de la carpeta que va a contener nuestro proyecto: `mkdir NOMBRE_CARPETA`
+* Dentro de dicha carpeta clonamos el repositorio de github: `git clone https://github.com/FranAnillo/decide`
+* Cambiamos a nuestra rama de trabajo: `git checkout NOMBRE_RAMA`
 
 
 # **Ejercicio de propuesta de cambio**
