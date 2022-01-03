@@ -59,6 +59,7 @@ Para la instalación de Decide, en primer lugar se ha creado un entorno virtual 
 
 Para activar el entorno virtual se ejecuta el siguiente comando:
 * `source NOMBRE_ENTORNO_VIRTUAL/bin/activate`
+
 Posteriormente, se creará una carpeta la cual va contener nuestro proyecto de github clonado, para lo cual se hará lo siguiente:
 * Creación de la carpeta que va a contener nuestro proyecto: `mkdir NOMBRE_CARPETA`
 * Dentro de dicha carpeta clonamos el repositorio de github: `git clone https://github.com/FranAnillo/decide`
