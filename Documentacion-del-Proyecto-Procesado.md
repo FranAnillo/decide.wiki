@@ -39,7 +39,9 @@ A continuación, se describirá las funciones implementadas por parte de cada mi
 
 **Algoritmo de la ley d'Hont**
 
-El algoritmo de la ley d'Hont es un método de promedio mayor que se utiliza comúnmente para asignar escaños en los sistemas de representación proporcional por listas electorales. La característica del método de promedio más alto es dividir el número total de votos obtenidos por los diferentes partidos políticos entre los divisores consecutivos, dando lugar a una secuencia de cocientes decrecientes para cada partido y asignando los escaños al promedio más alto.
+El algoritmo de la ley d'Hont es un método de promedio mayor que se utiliza comúnmente para asignar escaños en los sistemas de representación proporcional por listas electorales. La característica del método de promedio más alto es dividir el número total de votos obtenidos por los diferentes partidos políticos entre los divisores consecutivos, dando lugar a una secuencia de cocientes decrecientes para cada partido y asignando los escaños al promedio más alto. Para entender mejor como se realiza, la fórmula de la ley d'Hont es la siguiente:
+
+_cociente = V / (s + 1)
 
 Su implementación se ha realizado dentro de la función dhont(), que recibe como parámetros "seats", que se identifica con la cantidad de escaños que se van a repartir en la votación y "options", el cual contiene una lista de diccionarios con los nombres, identificadores y número de votos de los partidos participantes en la votación. El algoritmo iterará según el número de escaños que tenga que repartir y una vez obtenido el resultado dará una lista de diccionarios, en el que se mostrará el "options" previamente descrito y el número de escaños que ha obtenido ese partido mediante el atributo "postproc".
 
