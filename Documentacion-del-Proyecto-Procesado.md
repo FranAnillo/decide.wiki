@@ -56,6 +56,7 @@ Como editor del código del proyecto se ha utilizado Visual Studio Code ya que e
 Para la instalación de Decide, en primer lugar se ha creado un entorno virtual de Python con su lenguaje de programación. Para ello, primero se ha realizado actualizado la lista de paquetes disponible y posteriormente se ha creado en entorno virtual con los siguiente comandos:
 * Actualizamos la lista de paquetes: `sudo apt-get update`
 * Creamos el entorno virtual de Python: `python3 -m venv NOMBRE_ENTORNO_VIRTUAL`
+
 Para activar el entorno virtual se ejecuta el siguiente comando:
 * `source NOMBRE_ENTORNO_VIRTUAL/bin/activate`
 Posteriormente, se creará una carpeta la cual va contener nuestro proyecto de github clonado, para lo cual se hará lo siguiente:
