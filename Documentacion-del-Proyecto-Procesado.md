@@ -101,6 +101,10 @@ Ejecutamos las migraciones que la aplicación necesita para su correcto funciona
 Por último, ya estaría todo preparado para proceder a la ejecución:
 * `./manage.py runserver`
 
+# **Gestión de incidencias**
+
+# **Gestión del código fuente**
+
 # **Ejercicio de propuesta de cambio**
 
 # **Conclusiones y trabajo futuro**
