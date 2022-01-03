@@ -47,6 +47,7 @@ Su implementación se ha realizado dentro de la función dhont(), que recibe com
 
 # **Visión global del proceso de desarrollo**
 
+
 # **Entorno de desarrollo**
 
 Dentro del equipo de desarrollo se han usado dos entornos distintos para el desarrollo del proyecto. El primer entorno corresponde a una instalación de Ubuntu 20.04 LTS en un disco duro. El segundo entorno es Windows Subsystem for Linux (WSL) que es una máquina virtual de Ubuntu dentro de un sistema Windows.
