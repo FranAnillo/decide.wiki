@@ -119,7 +119,13 @@ Para llevar a cabo la gestión del código, se acordó con el otro equipo de tra
 
 En el repositorio existe una rama master del que se crean dos ramas correspondientes a los dos equipos de trabajo y del cual, cada miembro de los equipos irá creando sus ramas para el desarrollo de las implementaciones a realizar. Sólo se modificarán cosas sobre la rama del equipo si se ha consultado previamente con los miembros del equipo. 
 
-Dentro del repositorio hay dos proyectos distintos, uno para cada equipo, en el que se crearán sus respectivas issues. Éstas issues son gestionados por su correspodiente equipo en el que cada miembro irá creando las issues necesarias durante el desarrollo de sus tareas. Cada issue tendrá un título, una descripción (si procede), la asignación de las personas que la van a realizar y una etiqueta para saber de qué tipo es la issue. Aquí se encuentra nuestro tablero de <a href="https://github.com/FranAnillo/decide/projects/1"> issues</a>
+Dentro del repositorio hay dos proyectos distintos, uno para cada equipo, en el que se crearán sus respectivas issues. Éstas issues son gestionados por su correspodiente equipo en el que cada miembro irá creando las issues necesarias durante el desarrollo de sus tareas. Cada issue tendrá un título, una descripción (si procede), la asignación de las personas que la van a realizar y una etiqueta para saber de qué tipo es la issue. Aquí se encuentra nuestro tablero de <a href="https://github.com/FranAnillo/decide/projects/1"> issues</a>.
+
+Para implementar una funcionalidad, se creará una rama a partir de la rama de cada equipo la cual tendra que tener el siguiente formato: feature/PP-NN, siendo PP post-procesado y NN el número de la tarea a realizar, la cual viene indicada en el tablero de projects. Luego habrá otro tipo de ramas, que serán para arreglar bugs que puedan surgir al unir las partes de los diferentes miembros del equipo en la rama de equipo, las cuales tendrán el siguiente formato: hotfix/NOMBRE, donde NOMBRE es la parte que se habrá arreglado.
+
+
+
+
 
 # **Ejercicio de propuesta de cambio**
 
