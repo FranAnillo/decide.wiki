@@ -138,6 +138,11 @@ Esto métodos auxiliares permiten:
 
 ### QR
 
+### Página de bienvenida
+Se ha creado una página de bienvenida, para cuando entres a la web de decide. 
+Anteriormente al entrar a la web sin ninguna dirección, entrabas a un Error 404 "Pagina no encontrada", por el contrario, ahora accedes a una página inicial con un menú donde puedes elegir distintos sitios a visitar.
+Para ello se ha creado una fichero "index.html" y se ha redireccionado a el desde el fichero "urls.py", que se encuentra en la carpeta decide del repositorio.
+
 # **Visión global del proceso de desarrollo**
 
 El proyecto actual esta conformado por una serie de equipos de que se integran entre si para la construcción de un sistema complejo y completo. Para ello, la organización se ha dividido en dos grupos que son encargados de la realización de distintos incrementos relacionados con algunos módulos del producto final. Para potenciar la comunicación entre los integrantes, ambos grupos han designado un coordinador, que será el encargado de recibir y emitir las comunicaciones necesarias entre ambos, así como orquestas las reuniones que se consideren oportunas para la consecución de los objetivos.
