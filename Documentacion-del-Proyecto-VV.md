@@ -140,7 +140,9 @@ Esto métodos auxiliares permiten:
 
 ### Página de bienvenida
 Se ha creado una página de bienvenida, para cuando entres a la web de decide. 
+
 Anteriormente al entrar a la web sin ninguna dirección, entrabas a un Error 404 "Pagina no encontrada", por el contrario, ahora accedes a una página inicial con un menú donde puedes elegir distintos sitios a visitar.
+
 Para ello se ha creado una fichero "index.html" y se ha redireccionado a el desde el fichero "urls.py", que se encuentra en la carpeta decide del repositorio.
 
 # **Visión global del proceso de desarrollo**
