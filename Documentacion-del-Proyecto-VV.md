@@ -141,7 +141,7 @@ El código QR se genera con la intención de poder escanearlo y poder ver los re
 
 Para la implementación de este incremento, tan solo se ha tenido que modificar la vista de los resultados de las votaciones, "visualizeer.html".
 
-Para la creación de este código, se ha hecho uso de un script, dándole al código las características necesarias para que el QR haga lo que nosotros queremos.
+Para la creación de este código, se ha hecho uso de un script, dándole al código las características necesarias para que el QR haga lo que nosotros queremos. En este caso, le damos un ID, un tamaño y el valor, que es la url de la ventana en la que se encuetra, que el la del resultado de la votación.
 
 ~~~~
     var qr;
@@ -154,7 +154,7 @@ Para la creación de este código, se ha hecho uso de un script, dándole al có
     })();
 ~~~~
 
-Una vez creado, hemos llamado al código QR generado y lo hemos situado deentro del fichero en el lugar que deseabamos.
+Una vez creado, hemos llamado al código QR generado y lo hemos situado dentro del fichero en el lugar que deseabamos.
 
 
 ### Página de bienvenida
