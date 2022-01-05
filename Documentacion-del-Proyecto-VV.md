@@ -40,7 +40,7 @@ Las votación binaria consiste en una votación simple con únicamente dos respu
 
 Las votaciones preferencias consisten en una o varias preguntas, que se presentan junto a un conjunto de respuestas, las cuales deben ser ordenadas según la preferencia del encuestado
 
-El código QR...
+El código QR constiste en generar este código para así poder escanearlo y acceder a los resultados de las votaciones.
 
 Cuarto
 
@@ -136,7 +136,18 @@ Esto métodos auxiliares permiten:
  * Calcular la media de preferencia de una opción.
  * Crear un listado con el número de veces que se ha establecido en cada posición una opción concreta.
 
-### QR
+### Generación código QR
+El código QR se genera con la intención de poder escanearlo y poder ver los resultados de la votación directamente.
+
+Para la implementación de este incremento, tan solo se ha tenido que modificar la vista de los resultados de las votaciones, "visualizeer.html".
+
+Para la creación de este código, se ha hecho uso de un script, dándole al código las características necesarias para que el QR haga lo que nosotros queremos.
+
+~~~~
+~~~~
+
+Una vez creado, hemos llamado al código QR generado y lo hemos situado deentro del fichero en el lugar que deseabamos.
+
 
 ### Página de bienvenida
 Se ha creado una página de bienvenida, para cuando entres a la web de decide. 
