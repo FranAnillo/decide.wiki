@@ -144,6 +144,14 @@ Para la implementación de este incremento, tan solo se ha tenido que modificar 
 Para la creación de este código, se ha hecho uso de un script, dándole al código las características necesarias para que el QR haga lo que nosotros queremos.
 
 ~~~~
+    var qr;
+    (function() {
+            qr = new QRious({
+            element: document.getElementById('qr-code'),
+            size: 100,
+            value: window.location.href
+        });
+    })();
 ~~~~
 
 Una vez creado, hemos llamado al código QR generado y lo hemos situado deentro del fichero en el lugar que deseabamos.
