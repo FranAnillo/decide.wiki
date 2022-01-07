@@ -32,7 +32,7 @@ Finalmente, el conjunto de los incrementos acordados fueron:
  * Implementación de votaciones binarias
  * Implementación de votaciones preferencia
  * Incorporación de un código QR para la visualización de los resultados
- * 
+ * Incorporación de Facebook y Twitter para compartir los resultados de una votación.
  * 
  *
 
@@ -40,9 +40,9 @@ Las votación binaria consiste en una votación simple con únicamente dos respu
 
 Las votaciones preferencias consisten en una o varias preguntas, que se presentan junto a un conjunto de respuestas, las cuales deben ser ordenadas según la preferencia del encuestado
 
-El código QR constiste en generar este código para así poder escanearlo y acceder a los resultados de las votaciones.
+El código QR consiste en generar este código para así poder escanearlo y acceder a los resultados de las votaciones.
 
-Cuarto
+Los botones de facebook y twitter sirven para compartir los resultados de una votación por cada una de las redes.
 
 Quinto
 
@@ -156,7 +156,16 @@ Para la creación de este código, se ha hecho uso de un script, dándole al có
 
 Una vez creado, hemos llamado al código QR generado y lo hemos situado dentro del fichero en el lugar que deseabamos.
 
+### Botones de facebook y twitter para compartir los resultados de una votación.
+Los botones de facebook y twitter se muestran en la página de visualizacion de resultados con la intención de poder compartir los resultados de una votación por ambas redes sociales.
 
+Para llevar a cabo dicho incremento se ha tenido que añadir a la clase visualizer.html el siguiente código.
+~~~~
+<div class="row"></div>
+                <a href="javascript:var dir=window.document.URL;var tit=window.document.title;var tit2=encodeURIComponent(tit);window.location.href=('http://twitter.com/?status='+'%20'+dir+'');"><img src="https://www.mundocuentas.com/wp-content/uploads/2020/11/twitter-logo-mundocuentas.png" border="0" width="120" height="80" alt="Compartir" /></a>
+                <a href="javascript:var dir=window.document.URL;var tit=window.document.title;var tit2=encodeURIComponent(tit);var dir2= encodeURIComponent(dir);window.location.href=('http://www.facebook.com/share.php?u='+dir2);">
+                    <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxIPEBAQEBIQFhAXEBMWFhUPEA8QExYVFhIZGBYXFRUYHSggGBolHRgYITEiJSsrLjAuFx8zODM" border="0" width="75" height="75" alt="Compartir" /></a>
+~~~~
 ### Página de bienvenida
 Se ha creado una página de bienvenida, para cuando entres a la web de decide. 
 
