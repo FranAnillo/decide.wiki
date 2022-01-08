@@ -33,8 +33,8 @@ Finalmente, el conjunto de los incrementos acordados fueron:
  * Implementación de votaciones preferencia
  * Incorporación de un código QR para la visualización de los resultados
  * Incorporación de Facebook y Twitter para compartir los resultados de una votación.
- * 
- *
+ * Incorporación de un gráfico de sectores que muestre el resultado de la votación.
+ * Incorporación de una página de inicio.
 
 Las votación binaria consiste en una votación simple con únicamente dos respuestas, correspondientes al Sí y el No.
 
@@ -42,11 +42,11 @@ Las votaciones preferencias consisten en una o varias preguntas, que se presenta
 
 El código QR consiste en generar este código para así poder escanearlo y acceder a los resultados de las votaciones.
 
-Los botones de facebook y twitter sirven para compartir los resultados de una votación por cada una de las redes.
+Los botones de Facebook y Twitter sirven para compartir los resultados de una votación por cada una de las redes.
 
-Quinto
+El muestreo de los resultados de una votación por medio de un gráfico de sectores.
 
-Sexto
+Creación de una página de inicio al que llegue el usuario y no lance el error 404.
 
 En función de lo acordado, el diagrama de entidades termina de la siguiente forma:
 
