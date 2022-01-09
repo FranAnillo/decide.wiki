@@ -180,6 +180,61 @@ El equipo definió como una incidencia cualquier hecho o situación que pueda re
 
 A continuación se expondrá el proceso que el equipo seguirá para la creación de incidencias, gestión y resolución.
 
+
+
+El plan de gestión de incidencias se conforma de las pautas y actuaciones relativas a la realización de modificaciones o adiciones al subsistema desarrollado por parte del propio equipo de desarrollo.
+
+Se entiende como incidencia cualquier situación inesperada que pueda afectar a alguno de los integrantes del equipo, como son los fallos en los equipos informáticos, la pérdida del trabajo realizado, problemas de desarrollo para los cuales no se encuentra solución en un periodo justificable de tiempo y, en general, cualquier asunto que pueda dificultar el correcto progreso del proyecto.
+
+En el supuesto que algún integrante del equipo de desarrollo encontrara alguna situación reconocida como incidencia, el plan de gestión de incidencias recoge una guía para la creación, gestión y resolución de esta.
+
+1. Se comunica al Project Manager la apertura de una incidencia por alguno de los canales escritos habilitados para tal efecto. Esta comunicación irá acompañada de una breve explicación de la situación que atenderá a la siguiente plantilla:
+
+| Plantilla | Incidencia Interna |
+| ----- | ----- |
+| Generador de la incidencia | Miembro del equipo de desarrollo |
+| Motivo de la creación de la incidencia | Descripción breve de la incidencia interna |
+| Sección del código afectada | Ruta y nombre de los ficheros afectados, si los hubiese |
+| Propuesta de solución | Posible solución que propone el integrante del equipo de desarrollo |
+| Miembros propuestos para la resolución | Listado de integrantes que se estima son necesarios para la resolución |
+| Prioridad estimada | Importancia de la resolución según el generador de la incidencia [Alta, Media, Baja] |
+
+2. Se procede con la convocatoria de reunión a todos los integrantes del equipo de desarrollo con objeto de explicar, gestionar y, si procede, solucionar la incidencia. La elección de la fecha de celebración de la reunión corresponderá al Project Manager, sin perjuicio, en la medida de los posibles, de las obligaciones habituales de cada integrante de equipo respecto al trabajo asignado.
+
+3. Durante la reunión, se presentará al equipo de desarrollo la incidencia recibida por parte del generador de la incidencia, quien podrá aportar cuantas pruebas gráficas estime, así como cuantas explicaciones considere y/o le sean requeridas.
+
+4. Los integrantes del equipo de desarrollo debatirán y tomarán aquella solución que estimen mejor y más conveniente para el correcto desarrollo del proyecto. Una vez hallado el consenso, el Project Manager deberá rellenar la siguiente plantilla:
+
+| Plantilla | Reunión de Incidencia |
+| ---- | ---- |
+| Fecha de la reunión | Fecha en la que tiene lugar la reunión |
+| Asistentes | Listado de asistentes |
+| Descripción de la incidencia | Descripción detallada de la incidencia tras la valoración de los asistentes |
+| Sección del código afectado | Ruta y nombre de los ficheros afectados, si los hubiese |
+| Tiempo estimado de resolución | Tiempo aproximado que se invertirá en la solución de la incidencia |
+| Propuesta de solución | Posible solución que propone el integrante del equipo de desarrollo |
+| Miembros designados | Listado de integrantes asignados a la solución |
+| Prioridad real | Importancia de la resolución según el equipo de desarrollo [Alta, Media, Baja ] |
+
+5. Tras la reunión, se procederá a la creación de una nueva tarea en el tablero correspondiente con la descripción de los datos obtenidos en la reunión: descripción de la incidencia, sección del código afectado, tiempo estimado de resolución y propuesta de solución. De la misma forma, se encontrará asignada al integrante o los integrantes encargados.
+
+6. Los encargados de resolver la incidencia, en caso de estar relacionado con el código fuente del proyecto, crearán una nueva rama, según la política de creación de estas para realizar las modificaciones oportunas. 
+
+7. Una vez ejecutada la solución y completado el desarrollo, se completará el siguiente informe:
+
+| Plantilla | Resolución Incidencia |
+| ---- | ---- |
+| Fecha de resolución | Fecha en la que es implementada la solución |
+| Tiempo empleado | Tiempo total empleado en la resolución |
+| Solución implementada | Descripción detallad de la solución ejecutada y los efectos resultantes |
+| Sección del código afectada | Ruta y nombre de los ficheros afectados, si los hubiese |
+
+8. Dicho informe será presentado al Project Manager, quien contrastará los resultados con la incidencia presentada y determinará si esta ha sido resuelta.
+
+9. Por último, el Project Manager desplazará la issue del tablero de tareas a la columna "Done" y procederá a su cierre.
+
+
+
 # **Ejercicio de propuesta de cambio**
 
 El cambio que proponemos consiste en la implementación del algoritmo de Webster modificado, siendo este una variante del ya implementado. Este cambio implica la realización de un nuevo algoritmo de postprocesado y hacer posible su selección, en el archivo views.py, junto a la realización de nuevos tests, tests.py, para comprobar el correcto funcionamiento de este. Ofreciendo al final, un nuevo algoritmo listo y preparado para integrarse con las votaciones y sus resultados.
