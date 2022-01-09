@@ -67,7 +67,7 @@ Donde:
 
 Se han implementado dos tipos de políticas de commits, una para el Equipo-1 y otra para el Equipo-2.
 
-1. La estrategia a utilizar por el Equipo-1 es que para los distintos commits atenderá a "1 issue, 1 branch". De esta forma, se creará una única rama por cada "issue" en el tablero de desarrollo.
+La estrategia a utilizar por el Equipo-1 es que para los distintos commits atenderá a "1 issue, 1 branch". De esta forma, se creará una única rama por cada "issue" en el tablero de desarrollo.
 
 La estructura de los commits responderá a la siguiente formula:
 
@@ -83,7 +83,7 @@ Donde:
 
 
 
-2. La estrategia a utilizar por el Equipo-2 es que para los distintos commits atenderá a "1 issue, 1 branch". De esta forma, se creará una única rama por cada "issue" en el tablero de desarrollo.
+La estrategia a utilizar por el Equipo-2 es que para los distintos commits atenderá a "1 issue, 1 branch". De esta forma, se creará una única rama por cada "issue" en el tablero de desarrollo.
 
 La estructura de los commits responderá a la siguiente formula:
 
