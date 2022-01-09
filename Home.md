@@ -65,7 +65,9 @@ Donde:
 
 ### Política de commits
 
-La estrategia a utilizar para los distintos commits atenderá a "1 issue, 1 branch". De esta forma, se creará una única rama por cada "issue" en el tablero de desarrollo.
+Se han implementado dos tipos de políticas de commits, una para el Equipo-1 y otra para el Equipo-2.
+
+La estrategia a utilizar por el Equipo-1 es que para los distintos commits atenderá a "1 issue, 1 branch". De esta forma, se creará una única rama por cada "issue" en el tablero de desarrollo.
 
 La estructura de los commits responderá a la siguiente formula:
 
@@ -78,6 +80,23 @@ Donde:
  * [TipoDeCommit] es "Cambio/s", "Adición", "Eliminación" o "Actualización"
  * [FicheroModificado] es el nombre del fichero cambiado
  * [DescripcionModificacion] es un breve resumen de lo realizado en el commits en el que se describa lo que ha ganado la aplicación con la modificación
+
+
+La estrategia a utilizar por el Equipo-2 es que para los distintos commits atenderá a "1 issue, 1 branch". De esta forma, se creará una única rama por cada "issue" en el tablero de desarrollo.
+
+La estructura de los commits responderá a la siguiente formula:
+
+[NumeroDeLaTarea]-[NombreDeLaTarea] 
+
+[DescripcionModificacion]
+
+Donde:
+
+ * [NumeroDeLaTarea] es el numero que tiene la "issue" en el tablero del proyecto
+ * [NombreDeLaTarea] es el nombre que tiene la "issue" en el tablero del proyecto
+ * [DescripcionModificacion] es un breve resumen de lo realizado en el commits en el que se describa lo que ha ganado la aplicación con la modificación
+
+Este tipo de commits se comenzaron a hacer a partir de la promulgación de esta polótica
 
 # **Gestión de la construcción e integración continua**
 
