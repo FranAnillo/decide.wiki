@@ -18,7 +18,7 @@ Este es un documento para llevar los registros y acciones realizadas por el equi
 * Total de reuniones presenciales: 0, debido a los horarios de cada uno no hemos podido quedar de manera presencial.
 * Total de reuniones virtuales: 9 reuniones.
 * Total de tiempo empleado en reuniones presenciales: 0
-* Total de tiempo empleado en reuniones virtuales: 4 horas aproximadas por reunión.
+* Total de tiempo empleado en reuniones virtuales: 3 horas aproximadas por reunión.
 
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 ## ACTA 2021-01 (1 de noviembre)
@@ -63,7 +63,7 @@ Este es un documento para llevar los registros y acciones realizadas por el equi
   * Rodríguez Holgado, Gonzalo
   * Salas Castizo, Rafael
 * Acuerdos tomados:
-  * Acuerdo 2021-04-01: Se implementan los casos de prueba a realizar para cada tipo de algoritmo a implementar para la entrega M2.
+  * Acuerdo 2021-04-01: Se implementan los casos de prueba a realizar para cada tipo de algoritmo para la entrega M2.
 
 
 ## ACTA 2021-05 (19 de diciembre)
