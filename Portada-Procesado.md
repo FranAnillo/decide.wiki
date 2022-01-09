@@ -19,6 +19,6 @@ Miembro del equipo  | Implicación |
 [Salas Castizo, Rafael]:https://github.com/rafsalcas1
 
 ## Enlaces de interés
-* [Diario del equipo](https://github.com/)
-* [Documentación del equipo](https://github.com/)
-* [Repositorio de código](https://github.com/)
+* [Diario del equipo](https://github.com/FranAnillo/decide/wiki/Diario-del-equipo-Procesado)
+* [Documentación del equipo](https://github.com/FranAnillo/decide/wiki/Documentacion-del-Proyecto-Procesado)
+* [Repositorio de código](https://github.com/FranAnillo/decide)
