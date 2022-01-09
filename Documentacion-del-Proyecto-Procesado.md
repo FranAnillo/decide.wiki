@@ -95,6 +95,28 @@ En cuanto a su implementación, se encuentra en la función hamilton(). El algor
 
 # **Visión global del proceso de desarrollo**
 
+Para comprender como ha sido el proceso de desarrollo seguido durante le ejecución del proyecto, se expondrá como ejemplo la implementación del incremento de la ley de Hamilton. Esta nueva funcionalidad consiste en permitir la realización, según el proceso descrito por la ley de Hamilton, de votaciones. Este método está diseñado para ser eficaz a la hora de garantizar la proporcionalidad entre los votos y el número de asientos, o escaños recibidos, en unas elecciones. Para conocer más de la ley de Hamilton pinche aquí: Hamilton.
+
+Como cualquier nueva funcionalidad que se decide añadir al proyecto, se definen las tareas a realizar, las cuales serán: el desarrollo de la nueva funcionalidad en sí misma, y la realización de las múltiples pruebas, que se encargarán de detectar el correcto funcionamiento de la nueva funcionalidad.
+
+Para poder organizar estas tareas, se ha utilizado la herramienta de “issues” proporcionada por GitHub, y a su vez, estas han sido organizadas en el tablero de la sección “projects” asignada a cada equipo. A cada “issue” se le ha asignado una etiqueta que muestra cual es su objetivo: “bug”, “enhancement” o “test”. Una vez creada la “issue”, se le asigna a los miembros del equipo encargados de la misma. Para conocer más sobre la gestión de las “issues” seguida por los miembros del proyecto, pulse aquí: Gestión de incidencias
+
+En este caso, para el desarrollo del incremento de la ley de Hamilton, se crearon las "issues": Aplicar el algoritmo de votación por la regla de hamilton y "Creacion tests de la regla de Hamilton", las cuales fueron asignadas al correspondiente miembro del equipo.
+
+Una vez asignadas las tareas, se pasó al proceso de programación. Para ello se creó una nueva rama, desde la rama “Equipo-2”, en la que poder desarrollar la nueva funcionalidad y se movió la “issue” de “Aplicar el algoritmo de votación por la regla de hamilton” a la columna de “in progress”. Tras esto, se clonó la nueva rama y se comenzó el proceso de programación, el cual se realizó sobre el IDE elegido de cada uno del miembro asignado.
+
+En cuanto al desarrollo de la ley de Hamilton, se comenzó estudiando el funcionamiento de la Ley de Hamilton. Tras comprender su funcionamiento se escribió el algoritmo en pseudocódigo, para asegurarse que se comprendía correctamente cual es el funcionamiento de esta Ley dando paso a la implementación a código. Cuando se realizó el correspondiente método, se hizo “commit” y “push” sobre el repositorio. Cuando se comprobó que el método funcionaba correctamente y se subió a su correspondiente rama, se creó una pull-request en la que se indicaba el mergeo a la rama principal "Equipo-2". Cuando los compañeros a los que se les habia asignado para revisar la rama le dieron el visto bueno, se mergeó dicha rama y se marcó como finalizada la “issue” con título: “Aplicar el algoritmo de votación por la regla de hamilton”.
+
+A continuación, se inició el desarrollado de la prueba de la funcionalidad, por lo que se desplazó la “issue” de “Creacion tests de la regla de Hamilton” a la columna de “in progress”. Seguidamente se decidió cuales serían las pruebas necesarias para poder comprobar el correcto funcionamiento del algoritmo desarrollado previamente.
+
+Una vez se decidieron las pruebas a realizar, se siguió un procedimiento parecido al anterior, en el cual a quien se le asignó la tarea realizó dichos tests, y tras comprobar el correcto funcionamiento de estas, se hizo “commit” y “push” sobre el repositorio. Cuando se terminó esto, y los revisores dieron su aprobación a las pruebas, se realizó el mergeo y se marcó como finalizada la “issue” en cuestión.
+
+Al terminar todo este procedimiento, se puede decir que el desarrollo de la funcionalidad en cuestión ha sido finalizado.
+
+En concreto, todo el proceso descrito en esta sección, fue elaborado sobre las ramas feature/PP-45 para aplicar el algoritmo de votación por la regla de hamilton y feature/PP-56 para la creacion de ñps tests de la regla de Hamilton.
+
+
+
 
 # **Entorno de desarrollo**
 
