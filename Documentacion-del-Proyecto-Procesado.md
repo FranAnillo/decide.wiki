@@ -95,7 +95,7 @@ En cuanto a su implementación, se encuentra en la función hamilton(). El algor
 
 # **Visión global del proceso de desarrollo**
 
-Para comprender como ha sido el proceso de desarrollo seguido durante le ejecución del proyecto, se expondrá como ejemplo la implementación del incremento de la ley de Hamilton. Esta nueva funcionalidad consiste en permitir la realización, según el proceso descrito por la ley de Hamilton, de votaciones. Este método está diseñado para ser eficaz a la hora de garantizar la proporcionalidad entre los votos y el número de asientos, o escaños recibidos, en unas elecciones. Para conocer más de la ley de Hamilton pinche aquí: Hamilton(https://github.com/FranAnillo/decide/wiki/Documentacion-del-Proyecto-Procesado).
+Para comprender como ha sido el proceso de desarrollo seguido durante le ejecución del proyecto, se expondrá como ejemplo la implementación del incremento de la ley de Hamilton. Esta nueva funcionalidad consiste en permitir la realización, según el proceso descrito por la ley de Hamilton, de votaciones. Este método está diseñado para ser eficaz a la hora de garantizar la proporcionalidad entre los votos y el número de asientos, o escaños recibidos, en unas elecciones.
 
 Como cualquier nueva funcionalidad que se decide añadir al proyecto, se definen las tareas a realizar, las cuales serán: el desarrollo de la nueva funcionalidad en sí misma, y la realización de las múltiples pruebas, que se encargarán de detectar el correcto funcionamiento de la nueva funcionalidad.
 
