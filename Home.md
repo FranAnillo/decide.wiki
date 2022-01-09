@@ -110,7 +110,7 @@ El repositorio del código fuente es gestionado mediante la plataforma de GitHub
 Dentro de este cada equipo cuenta con su propia rama de tipo "develop", de la cual se obtienen cuantas ramas se estimen oportunas, atendiendo al plan de gestión del código fuente.
 
 Con cada commits realizado, los distintos integrantes de los equipos avisan a sus respectivos Project Manager para que supervisen el correcto funcionamiento de forma previa a la realización del merge, con objeto de verificar que los cambios realizados no han afectado al conjunto del proyecto.
-En el caso del Equipo-2 se pone a dos integrantes del equipo para que den su visto bueno al mergeo correspondiente y haya una supervisión de la integración
+En el caso del Equipo-2, además, se pone a dos integrantes del equipo para que den su visto bueno al mergeo correspondiente y haya una supervisión de la integración
 
 ### Codacy
 
