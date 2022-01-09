@@ -187,10 +187,15 @@ El cambio que proponemos consiste en la implementación del algoritmo de Webster
 El proceso que sigue esta propuesta es el siguiente:
 
 Primero se realiza la creación de la Issue, se le establece la label 'enhancement' y se le asigna a uno o varios miembros del equipo de post procesado.
+
 Se creará una nueva rama a raíz de 'Equipo-2' nombrándola de la siguiente forma: feature/PP-númeroIssue.
+
 A continuación el equipo comenzará a desarrollar el algoritmo, traduciendo el método Webster Modificado a nuestro lenguaje y ofreciendo la posibilidad de ser seleccionado.
+
 Tras acabar de desarrollar el algoritmo, se realizará un commit indicando que se ha desarrollado el algoritmo, con 'git add .' para añadir los cambios,'git commit - m "mensaje"' para realizar el commit y 'git push' para subirlo al repositorio.
+
 Una vez asegurado que el algoritmo se ha completado satisfactoriamente, se procede a realizar el mismo proceso con los tests, para comprobar que el código funciona correctamente en cualquiera de los casos. Se seguiría el mismo proceso que en la implementación del método con la única variante de que se asignaría la label 'test' a la issue.
+
 Con la nueva característica lista, se realiza una pull request con todo el contenido establecido, así nuestra característica ya está lista en 'Equipo-2' para una futura versión de 'master'.
 
 
