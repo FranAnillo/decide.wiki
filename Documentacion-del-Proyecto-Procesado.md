@@ -37,6 +37,7 @@ Soportar diferentes tipos de votación: lograr que el módulo de postprocesado s
 # **Descripción del sistema**
 A continuación, se describirá las funciones implementadas por parte de cada miembro del equipo.
 
+
 **Algoritmo de la ley d'Hont**
 
 El algoritmo de la ley d'Hont es un método de promedio mayor que se utiliza comúnmente para asignar escaños en los sistemas de representación proporcional por listas electorales. La característica del método de promedio más alto es dividir el número total de votos obtenidos por los diferentes partidos políticos entre los divisores consecutivos, dando lugar a una secuencia de cocientes decrecientes para cada partido y asignando los escaños al promedio más alto. 
@@ -64,11 +65,6 @@ Es un sistema de proceso electoral en el que las votaciones se realizan mediante
 
 Sobre la implementación, se empieza con la integración con el módulo de votación para elegir el formato de los datos que se iban a mandar después de hacer el tally. Después de esto, hicimos un selector para el "votingType", es decir, el tipo de votación que se creaba, asociándose ésta con uno de los algoritmos que habíamos creado para postprocesar los datos, en concreto el de relativa y absoluta, ya que estos no requerían la modificación del modelo de votación. La condición era que el parámetro "order_options" no estuviera vacío, en cuyo caso se asignaba el tipo de votación "BORDA". Podíamos usar esa condición ya que es el único método que requería de "order_options", los demás solo necesitan opciones normales. En cuanto al código, se encuentra en la función con su mismo nombre. Para acceder a esta función, el parámetro "type" del "data" debe ser "BORDA", que ya hemos comentado cómo se establece, y la longitud del parámetro "order_options", que es donde se encuentras los resultados de las votaciones, tiene que ser mayor que 0. El método "borda(self, order_options)" recibe como parámetro esas opciones ordenadas que contiene una lista de diccionarios con los nombres, identificadores, posición y votos para cada opción, es decir, con 3 opciones recibiríamos 3*3 líneas en order_options. Por tanto, para dar el resultado, haremos que solo aparezcan una ocurrencia por opción, de manera que para 3 opciones, tengamos 3 líneas en la salida, una por opción. Para calcular las puntuaciones vamos a explicarlo con la "Opción1", y será aplicable al resto de opciones. Se multiplicarán los votos de Opción1 en primera posición (es decir, el número de personas que lo han puesto en primera posición) por n, siendo n el número total de opciones. A ese número obtenido se le sumará los votos de Opción1 en segunda posición multiplicados por n-1, y así sucesivamente. La puntuación final de cada opción se almacena en la variable "postproc" que añadimos al diccionario. Para la salida, ordenaremos las opciones de mayor a menor atendiendo a esa nueva variable.
 
-**Algoritmo de Webster**
-
-Es un método similar al de d'Hont, varía en los divisores que emplea al asignar escaños, este algoritmo hace uso de divisores impares a diferencia del algoritmo de d'Hont. Este método está diseñado para disminuir la función de prioridad de los partidos con más votos a medida que consiguen escaños, de una manera más drástica que en el caso de los divisores naturales. 
-
-En cuanto a su implementación, se encuentra en la función webster(). El algoritmo recibe como parámetros: "seats", el cual identifica la cantidad de escaños a repartir en la votación, y "options", el cual contiene una lista de diccionarios con los nombres, identificadores y número de votos de los participantes en la votación. El algoritmo repartirá los escaños según los pasos definidos en el algoritmo de webster, y una vez obtenidos los resultados, el algoritmo responderá con un una lista de diccionarios, en la que vendrán las opciones por el número de escaños obtenidos. El diccionario de cada opción contendrá su nombre, su número, el número de votos y el número de escaños obtenidos, que estará definido en la variable 'postproc'.
 
 **Algoritmo de sustracción**
 
@@ -77,11 +73,19 @@ Permite la realización de votos sustractivos, votos que restarán a los partido
 En cuanto a su implementación, se encuentra en la función subtrac(). El algoritmo recibe como parámetros: "seats", el cual identifica la cantidad de escaños a repartir en la votación, y "options", el cual contiene una lista de diccionarios con los nombres, identificadores y número de votos de los participantes en la votación. El algoritmo calculará cual es la cantidad de votos finales de cada opción, es decir, sumará y restará los votos a cada opción según los resultados que hayan obtenido en las elecciones. Tras esto, el algoritmo llamara a la función dhont(), a la cuál le pasará la variable seats y la suma final de cada opción en la variable options.
 
 
+**Algoritmo de Webster**
+
+Es un método similar al de d'Hont, varía en los divisores que emplea al asignar escaños, este algoritmo hace uso de divisores impares a diferencia del algoritmo de d'Hont. Este método está diseñado para disminuir la función de prioridad de los partidos con más votos a medida que consiguen escaños, de una manera más drástica que en el caso de los divisores naturales. 
+
+En cuanto a su implementación, se encuentra en la función webster(). El algoritmo recibe como parámetros: "seats", el cual identifica la cantidad de escaños a repartir en la votación, y "options", el cual contiene una lista de diccionarios con los nombres, identificadores y número de votos de los participantes en la votación. El algoritmo repartirá los escaños según los pasos definidos en el algoritmo de webster, y una vez obtenidos los resultados, el algoritmo responderá con un una lista de diccionarios, en la que vendrán las opciones por el número de escaños obtenidos. El diccionario de cada opción contendrá su nombre, su número, el número de votos y el número de escaños obtenidos, que estará definido en la variable 'postproc'.
+
+
 **Algoritmo de Hamilton**
 
 Es un método similar al de d'Hont y webster dónde se hace el reparto de unos escaños, sin embargo en esta método se calcula a cada una de las opciones una cuota según la cantidad de votos que han obtenido y se multiplica por los escaños totales, obteniendo así la cantidad de escaños que obtiene esta opción.
 
 En cuanto a su implementación, se encuentra en la función hamilton(). El algoritmo recibe como parámetros: "seats", el cual identifica la cantidad de escaños a repartir en la votación, y "options", el cual contiene una lista de diccionarios con los nombres, identificadores y número de votos de los participantes en la votación. El algoritmo repartirá los escaños según los pasos definidos en el algoritmo de hamilton, y una vez obtenidos los resultados, el algoritmo responderá con un una lista de diccionarios, en la que vendrán las opciones por el número de escaños obtenidos. El diccionario de cada opción contendrá su nombre, su número, el número de votos y el número de escaños obtenidos, que estará definido en la variable 'postproc'.
+
 
 **Otros cambios en el proyecto**
 
