@@ -174,17 +174,9 @@ Por último, ya estaría todo preparado para proceder a la ejecución:
 
 # **Gestión de incidencias**
 
-Para gestionar las incidencias que pudieran surgir durante la realización del proyecto se realizó un plan de gestión de incidencias con el fin de conocer y saber cómo actuar ante la aparición de una incidencia.
-
-El equipo definió como una incidencia cualquier hecho o situación que pueda repercutir en cualquier miembro del equipo y que pueda afectar en la realización de alguna de las tareas a realizar como podrían ser fallos en el entorno de trabajo, complicación en la realización de alguna de las tareas, abandono por parte de algún miembro del equipo.
-
-A continuación se expondrá el proceso que el equipo seguirá para la creación de incidencias, gestión y resolución.
-
-
-
 El plan de gestión de incidencias se conforma de las pautas y actuaciones relativas a la realización de modificaciones o adiciones al subsistema desarrollado por parte del propio equipo de desarrollo.
 
-Se entiende como incidencia cualquier situación inesperada que pueda afectar a alguno de los integrantes del equipo, como son los fallos en los equipos informáticos, la pérdida del trabajo realizado, problemas de desarrollo para los cuales no se encuentra solución en un periodo justificable de tiempo y, en general, cualquier asunto que pueda dificultar el correcto progreso del proyecto.
+Se entiende como incidencia cualquier situación inesperada que pueda afectar a alguno de los integrantes del equipo, como son los fallos en los equipos informáticos, la pérdida del trabajo realizado, problemas de desarrollo para los cuales no se encuentra solución en un periodo justificable de tiempo, abandono por parte de algún miembro del equipo y, en general, cualquier asunto que pueda dificultar el correcto progreso del proyecto.
 
 En el supuesto que algún integrante del equipo de desarrollo encontrara alguna situación reconocida como incidencia, el plan de gestión de incidencias recoge una guía para la creación, gestión y resolución de esta.
 
