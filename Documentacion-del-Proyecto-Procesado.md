@@ -1,11 +1,11 @@
 # **Indicadores del proyecto**
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues| Incremento |
 ------------- | ------------- |------------- | ------------- |------------- | ------------- |------------- |
-Caparrós López, Paula | HH | 8 | 363 | ZZ | II | Descripcion breve |
-Pozas Delgado-Brackenbury, Luis | HH | 7 | 186 | ZZ | II | Descripcion breve |
-Rodriguez Camino, Diego Miguel | HH | 11 | 535 | ZZ | II | Descripcion breve |
-Salas Castizo, Rafael | HH | 12 | 586 | ZZ | II | Descripcion breve |
-Total | HH | XX | YY | ZZ | II | Descripcion breve |
+Caparrós López, Paula | HH | 8 | 363 | ZZ | 10 | Descripcion breve |
+Pozas Delgado-Brackenbury, Luis | HH | 7 | 186 | ZZ | 10 | Descripcion breve |
+Rodriguez Camino, Diego Miguel | HH | 11 | 535 | ZZ | 11 | Descripcion breve |
+Salas Castizo, Rafael | HH | 12 | 586 | ZZ | 11 | Algoritmo de webster y hamilton, junto a sus pruebas unitarias, y pruebas de carga, además de añadir la funcionalidad de visualización de los métodos en las votaciones |
+Total | HH | 38 | 1670 | ZZ | 42 |  |
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
 
