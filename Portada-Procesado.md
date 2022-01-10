@@ -8,10 +8,10 @@
 
 Miembro del equipo  | Implicación |
 ------------- | ------------- |
-[Caparrós López, Paula] | [0-10] |
-[Pozas Delgado-Brackenbury, Luis] | [0-10] |
-[Rodriguez Camino, Diego Miguel] | [0-10] |
-[Salas Castizo, Rafael] | [0-10] |
+[Caparrós López, Paula] | 10 |
+[Pozas Delgado-Brackenbury, Luis] | 10 |
+[Rodriguez Camino, Diego Miguel] | 10 |
+[Salas Castizo, Rafael] | 10 |
 
 [Caparrós López, Paula]:https://github.com/PaulaCaparros
 [Pozas Delgado-Brackenbury, Luis]:https://github.com/luipozdel
