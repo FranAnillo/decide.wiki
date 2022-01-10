@@ -2,7 +2,7 @@
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues| Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 **Alcón Granado, Álvaro** | HH | XX | YY | ZZ | II | Descripción breve |
-**Anillo Carrasco, Francisco José** | HH | XX | YY | ZZ | II | Descripción breve |
+**Anillo Carrasco, Francisco José** | 50 | XX | YY | ZZ | II | Descripción breve |
 **Cruz Martínez, Carlos** | 50 | 6 | 218 | 6 | 5 | Votaciones de tipo preferencia |
 **Dorante Sánchez, Daniel** | 50 | 52 | 123 | 1 | 3 | Gráfica para las votaciones |
 **Vicente Vázquez, Eugenio** | 8 | 3 | 46 | 1 | 3 | Generar código QR |
