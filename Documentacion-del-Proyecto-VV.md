@@ -4,7 +4,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues| Incremento |
 **Alcón Granado, Álvaro** | HH | XX | YY | ZZ | II | Descripción breve |
 **Anillo Carrasco, Francisco José** | HH | XX | YY | ZZ | II | Descripción breve |
 **Cruz Martínez, Carlos** | 50 | 6 | 218 | 6 | 5 | Votaciones de tipo preferencia |
-**Dorante Sánchez, Daniel** | HH | XX | YY | ZZ | II | Descripción breve |
+**Dorante Sánchez, Daniel** | HH | XX | YY | ZZ | II | Gráfica para las votaciones |
 **Vicente Vázquez, Eugenio** | HH | XX | YY | ZZ | II | Descripción breve |
 **Viera Vázquez, Jesús** | HH | XX | YY | ZZ | II | Descripción breve |
 **Total** | HH | XX | YY | ZZ | II | Descripción breve |
