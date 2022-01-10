@@ -247,3 +247,5 @@ Con la nueva característica lista, se realiza una pull request con todo el cont
 
 
 # **Conclusiones y trabajo futuro**
+
+Para concluir esta documentación, podemos destacar diversos aspectos del desarrollo. En concreto, la dificultad de tomar un proyecto ya desarrollado, sin conocerlo previamente, generando confusión al comienzo pero que, tras dedicarle tiempo en prácticas como individualmente, hemos podido llegar a comprender su funcionamiento y de donde dirigirnos para poder completar los incrementos establecidos. Además, pese a no haberse podido integrarse de mayor manera con los equipos, resultó ser muy satisfactorio observar como, algoritmos desarrollados por el equipo, cumplen con su función establecida. Mencionar que el uso de plantillas y de llevar una metodología en común entre los equipos, ha facilitado de gran manera el desarrollo de las tareas y de localizarlas.
