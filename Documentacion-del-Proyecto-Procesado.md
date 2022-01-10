@@ -5,7 +5,7 @@ Caparrós López, Paula | 58 | 8 | 363 | 9 | 10 | Algoritmos de mayoría absolut
 Pozas Delgado-Brackenbury, Luis | 61 | 7 | 186 | 4 | 10 | Algoritmo de dhont y sus pruebas unitarias, despliegue de vagrant, además de añadir la funcionalidad de visualización de los métodos en las votaciones, y realización de documento de equipo |
 Rodriguez Camino, Diego Miguel | 57 | 11 | 535 | 10 | 11 | Algoritmos de relavita y substración, y sus pruebas unitarias, además de añadir la funcionalidad de visualización de los métodos en las votaciones |
 Salas Castizo, Rafael | 60 | 12 | 586 | 13 | 11 | Algoritmo de webster y hamilton, junto a sus pruebas unitarias, y pruebas de carga, además de añadir la funcionalidad de visualización de los métodos en las votaciones, y realización de documento de equipo |
-Total | HH | 38 | 1670 | 36 | 42 |  |
+Total | 236 | 38 | 1670 | 36 | 42 |  |
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
 
