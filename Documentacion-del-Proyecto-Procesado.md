@@ -1,10 +1,10 @@
 # **Indicadores del proyecto**
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues| Incremento |
 ------------- | ------------- |------------- | ------------- |------------- | ------------- |------------- |
-Caparrós López, Paula | 58 | 8 | 363 | 9 | 10 | Algoritmos de mayoría absoluta y recuento borda, y sus test unitarios, además de añadir la funcionalidad de visualización de los métodos en las votaciones, y diario de equipo |
-Pozas Delgado-Brackenbury, Luis | 61 | 7 | 186 | 4 | 10 | Algoritmo de dhont y sus pruebas unitarias, despliegue de vagrant, además de añadir la funcionalidad de visualización de los métodos en las votaciones, y realización de documento de equipo |
-Rodriguez Camino, Diego Miguel | 57 | 11 | 535 | 10 | 11 | Algoritmos de relavita y substración, y sus pruebas unitarias, además de añadir la funcionalidad de visualización de los métodos en las votaciones |
-Salas Castizo, Rafael | 60 | 12 | 586 | 13 | 11 | Algoritmo de webster y hamilton, junto a sus pruebas unitarias, y pruebas de carga, además de añadir la funcionalidad de visualización de los métodos en las votaciones, y realización de documento de equipo |
+Caparrós López, Paula | 58 | 8 | 363 | 9 | 11 | Algoritmos de mayoría absoluta y recuento borda, y sus test unitarios, además de añadir la funcionalidad de visualización de los métodos en las votaciones, y diario de equipo |
+Pozas Delgado-Brackenbury, Luis | 61 | 7 | 186 | 4 | 11 | Algoritmo de dhont y sus pruebas unitarias, despliegue de vagrant, además de añadir la funcionalidad de visualización de los métodos en las votaciones, y realización de documento de equipo |
+Rodriguez Camino, Diego Miguel | 57 | 11 | 535 | 10 | 12 | Algoritmos de relavita y substración, y sus pruebas unitarias, además de añadir la funcionalidad de visualización de los métodos en las votaciones |
+Salas Castizo, Rafael | 60 | 12 | 586 | 13 | 13 | Algoritmo de webster y hamilton, junto a sus pruebas unitarias, y pruebas de carga, además de añadir la funcionalidad de visualización de los métodos en las votaciones, y realización de documento de equipo |
 Total | 236 | 38 | 1670 | 36 | 42 |  |
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
