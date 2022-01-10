@@ -1,13 +1,13 @@
 # **Indicadores del proyecto**
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues| Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-**Alcón Granado, Álvaro** | HH | XX | YY | ZZ | II | Descripción breve |
+**Alcón Granado, Álvaro** | 20 | 2 | 28 | 1 | 2 | Descripción breve |
 **Anillo Carrasco, Francisco José** | 50 | 64 | 81 | 6 | 6 | Votaciones binarias |
 **Cruz Martínez, Carlos** | 50 | 6 | 218 | 6 | 5 | Votaciones de tipo preferencia |
 **Dorante Sánchez, Daniel** | 50 | 52 | 160 | 1 | 3 | Gráfica para las votaciones |
-**Vicente Vázquez, Eugenio** | 8 | 3 | 46 | 1 | 3 | Generar código QR |
-**Viera Vázquez, Jesús** | HH | XX | YY | ZZ | II | Descripción breve |
-**Total** | HH | XX | YY | ZZ | II | Descripción breve |
+**Vicente Vázquez, Eugenio** | 20 | 3 | 46 | 1 | 3 | Generar código QR |
+**Viera Vázquez, Jesús** | 20 | 2 | 352 | 1 | 2 | Pagina de inicio |
+**Total** | 210 | 129 | 868 | 16 | 21 | Descripción breve |
 
 La tabla contiene la siguiente información de cada miembro del proyecto y el total de esta:
 
