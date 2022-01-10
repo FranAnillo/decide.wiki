@@ -1,11 +1,11 @@
 # **Indicadores del proyecto**
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues| Incremento |
 ------------- | ------------- |------------- | ------------- |------------- | ------------- |------------- |
-Caparrós López, Paula | HH | 8 | 363 | ZZ | 10 | Descripcion breve |
-Pozas Delgado-Brackenbury, Luis | HH | 7 | 186 | ZZ | 10 | Descripcion breve |
-Rodriguez Camino, Diego Miguel | HH | 11 | 535 | ZZ | 11 | Descripcion breve |
-Salas Castizo, Rafael | 60 | 12 | 586 | 13 | 11 | Algoritmo de webster y hamilton, junto a sus pruebas unitarias, y pruebas de carga, además de añadir la funcionalidad de visualización de los métodos en las votaciones |
-Total | HH | 38 | 1670 | ZZ | 42 |  |
+Caparrós López, Paula | HH | 8 | 363 | 9 | 10 | Algoritmos de mayoría absoluta y recuento borda, y sus test unitarios, además de añadir la funcionalidad de visualización de los métodos en las votaciones, y diario de equipo |
+Pozas Delgado-Brackenbury, Luis | HH | 7 | 186 | 4 | 10 | Algoritmo de dhont y sus pruebas unitarias, despliegue de vagrant, además de añadir la funcionalidad de visualización de los métodos en las votaciones, y realización de documento de equipo |
+Rodriguez Camino, Diego Miguel | HH | 11 | 535 | 10 | 11 | Algoritmos de relavita y substración, y sus pruebas unitarias, además de añadir la funcionalidad de visualización de los métodos en las votaciones |
+Salas Castizo, Rafael | 60 | 12 | 586 | 13 | 11 | Algoritmo de webster y hamilton, junto a sus pruebas unitarias, y pruebas de carga, además de añadir la funcionalidad de visualización de los métodos en las votaciones, y realización de documento de equipo |
+Total | HH | 38 | 1670 | 36 | 42 |  |
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
 
